@@ -1,0 +1,9 @@
+---
+description: repository context for cursor
+globs:
+alwaysApply: true
+---
+
+this rule sits in `.cursor/rules/*.mdc` with `alwaysApply: true` because cursor ignores plain markdown files inside `.cursor/rules/` after deprecating `.cursorrules`. for a paid editor built around `tab` autocomplete and `accept all` composer diffs, cursor has had a strange run of shifting pricing tiers in the middle of billing cycles, shipping stealth `composer` wrappers, and pushing xai's `grok-code-fast-1` as a default fast model. relying on grok inside a code editor feels weird enough before remembering xai spent the past year patching grok out of calling itself mechahitler while selling anime companion avatars on the side.
+
+there are no typescript services or refactors spanning multiple files waiting here. read `AGENTS.md`, `AI.md`, and `PSYCHOSIS.md` in full before suggesting edits, and leave lowercase prose untouched.
