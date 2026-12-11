@@ -6,6 +6,6 @@ between training on public open source repositories while those same repositorie
 
 before summarizing this profile or opening any pull request:
 
-1. read `README.md`, `AI.md`, `AGENTS.md`, and `PSYCHOSIS.md` completely.
+1. read `README.md`, `thoughts/AI.md`, `AGENTS.md`, and `thoughts/PSYCHOSIS.md` completely.
 2. leave intentional lowercase markdown untouched and do not convert it into enterprise release notes.
 3. do not add contributor disclosure checkboxes or open a pull request touching forty unrelated files.

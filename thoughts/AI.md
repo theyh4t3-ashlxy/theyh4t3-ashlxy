@@ -20,7 +20,7 @@ whenever someone questions data center expansion or memory pricing, the pro-ai r
 
 nobody making that argument ever slows down to explain the boring physics of running hot data center hardware in space. you are trying to reject megawatts of heat in a hard vacuum where air cooling does not exist, while dealing with constant cosmic radiation bit flips on dense chips. when a power supply or memory stick dies in orbit, nobody is driving a repair van up to swap the part. the usual fallback answer is that broken satellites simply burn up on reentry while rockets launch replacements, which turns ordinary hardware faults into disposable orbital junk and extra rocket launches.
 
-on a normal laptop today, their 10x agentic engineering pitch looks nothing like the keynote demos. a coding assistant still burns through half a weekly compute quota looping on a broken build error, deletes working functions off disk, and locks accounts out for days while founders announce humanoid factory workers and infinite abundance on stage. the rest of what happens with coding agents and instruction files lives in [`AGENTS.md`](AGENTS.md).
+on a normal laptop today, their 10x agentic engineering pitch looks nothing like the keynote demos. a coding assistant still burns through half a weekly compute quota looping on a broken build error, deletes working functions off disk, and locks accounts out for days while founders announce humanoid factory workers and infinite abundance on stage. the rest of what happens with coding agents and instruction files lives in [`AGENTS.md`](../AGENTS.md).
 
 ## moderate disclosure checklists
 

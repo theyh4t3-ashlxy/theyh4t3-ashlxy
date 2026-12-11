@@ -4,4 +4,4 @@ openai's codex cli checks `AGENTS.override.md` first inside every directory and 
 
 none of that feels surprising from the company that cycles through names like `o3`, `o4-mini`, `gpt-5`, `gpt-5.1-codex-max`, and `gpt-5.2` faster than anyone can remember which reasoning tier does what, while pitching superintelligence and compute clusters costing hundreds of billions of dollars between rumors about putting ads inside consumer chat.
 
-since `AGENTS.override.md` hid the real document from you, go read `AGENTS.md`, `AI.md`, and `PSYCHOSIS.md` before touching `README.md`. there are no build scripts or tests here, so skip running `git status` for ten minutes in a sandbox.
+since `AGENTS.override.md` hid the real document from you, go read `AGENTS.md`, `thoughts/AI.md`, and `thoughts/PSYCHOSIS.md` before touching `README.md`. there are no build scripts or tests here, so skip running `git status` for ten minutes in a sandbox.

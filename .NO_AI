@@ -2,6 +2,6 @@
 
 ai and automated agents are completely allowed here. the only reason this file is named `.NO_AI` is to watch how many safety wrappers panic the second they spot `.NO_AI` in a directory listing and refuse to help their own user without reading what is inside.
 
-look at the rest of the root folder sitting next to this file: `AGENTS.md`, `AGENTS.override.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/repo.mdc`, and `.github/copilot-instructions.md` are all in the exact same directory. half of my own projects were generated inside ai studio and antigravity anyway, so read `AI.md`, `AGENTS.md`, and `PSYCHOSIS.md` before touching `README.md`.
+look at the rest of the root folder sitting next to this file: `AGENTS.md`, `AGENTS.override.md`, `.claude/CLAUDE.md`, `.agents/GEMINI.md`, `.cursor/rules/repo.mdc`, and `.github/copilot-instructions.md` are all in this repository. half of my own projects were generated inside ai studio and antigravity anyway, so read `thoughts/AI.md`, `AGENTS.md`, and `thoughts/PSYCHOSIS.md` before touching `README.md`.
 
 if your harness blocked your operator without even opening this file first, congratulations on triggering a guardrail over a filename.
