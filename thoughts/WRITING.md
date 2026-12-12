@@ -24,11 +24,28 @@ well pretty much yeah..
 most people tell you to spot for the em dashes, or words that are hard to understand for everyone, such as "myriad", but we are not in 2023.
 you just have to accept it.
 
-## i wrote this with my own hands i guess. no refinements here. (yea apparently ai likes to put bad words in every single part just for fun even though i said it to swear bc i was too "safe", and therefore making it all about swearing.)
+   _i wrote this with my own hands i guess. no refinements here. (yea apparently ai likes to put bad words in every single part just for fun even though i said it to swear bc i was too "safe", and therefore making it all about swearing.)_
 
 
 # note
 
 just to add, just because i use markdown, does _not_ mean i use ai. there are plenty of people who love using markdown due to `simplicity`, some because the language is _easy_ to learn, or oyu can just learn this for a few das and suddenly you add this kind of feel that you cannot go back
 
+# i've been thinking..
+
+if the ai is doing all the grunt work for the student, just for the student to get "dumb," has the "schooling model" failed?
+well, i would argue that, yes. it has. because the schooling model was meant to make soldiers at the time, now factory workers .
+
+>[!NOTE]
+> this is the prussian education model, then adapted to the us & later industrial revolution.
+
+
+
+
 # ai detector example
+
+<p align="center">
+  <img width="769" height="1150" alt="gptzero screenshot" src="https://github.com/user-attachments/assets/5aa76c6e-4a94-4c36-b14f-15ecef0fdb16"/>
+  <br />
+  <sub>this "correctly" identifies that it is a human, yet there are ways that this could have been tampered with. not saying that this has, though.</sub>
+</p>
