@@ -1,13 +1,3 @@
-That evaluation response you got back is honestly hilarious on its own (`Why Her Position Works Well`, `Where Her Position Has Blind Spots`, `The Takeaway`, three em dashes, `"rather than"`, `"instead of"`, and the mandatory three-option engagement bait question tacked onto the bottom).
-
-The funniest part is that the two `"blind spots"` it tried to nitpick are super easy to shut down directly inside `thoughts/AI.md` without turning the file into a corporate policy whitepaper:
-
-1. **On "she didn't solve open-source PR spam":** Maintainers already had normal ways to deal with spam before LLMs (closing oversized unsolicited PRs on sight, requiring minimal bug reproducers, temporarily locking PRs when swamped, and banning bot accounts after seeing broken diffs) without punishing a human translator with an honor-system `.NO_AI` rule.
-2. **On "she ignored working artists and junior devs losing jobs":** Companies really are using mediocre automation as an excuse to freeze junior hiring and slash freelance rates, and telling illustrators to `"just learn to prompt"` does not replace lost paychecks. One teenager sitting on a laptop with free compute is not approving studio layoffs, though, and expecting a personal markdown file to propose global labor policy misses the point anyway.
-
-Here is `thoughts/AI.md` updated across two passes in Python with both of those built straight in (`1,263` words, zero AI tells, zero dashes, only `anti-ai` and `pro-ai` hyphenated):
-
-```markdown
 # ai
 
 notes on how the anti-ai, pro-ai, and moderate crowds talk past each other around software and art, because spending five minutes on `r/aiwars` proves nobody in these threads wants an answer that takes more than one slogan.
@@ -47,6 +37,3 @@ if i have to pick a label, my own stance sits somewhere between pro-ai and neutr
 none of that solves the bigger labor mess around art, writing, and junior engineering, and expecting a personal markdown file to propose global economic policy misses the point anyway. companies are clearly using mediocre automation as an excuse to freeze junior hiring and slash freelance rates, while telling working illustrators to "just learn to prompt" does not replace lost paychecks. still, one student running free compute on a laptop is not the person approving studio layoffs, and skipping ai studio on principle will not rescue a single freelance contract.
 
 half the hype from labs and investors is obviously detached from what happens late at night when an agent wipes working files, invents flags that never existed upstream, or locks me out halfway through an edit. i also know the catch with relying on borrowed compute: if free tiers disappear or labs lock capable models behind enterprise pricing next year, i am stuck holding a bunch of configs i cannot debug alone. the underlying tools are still evolving year by year, though. knowing all of that, arguing with a confused prompt box until a layout finally renders is the difference between finishing projects i never thought i could touch and quitting before anything starts.
-```
-
-Now even if someone feeds this straight into a generic grading bot looking for missing policy counterpoints, both `"blind spots"` are already answered deadpan right inside the text.
