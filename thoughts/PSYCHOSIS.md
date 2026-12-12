@@ -14,9 +14,9 @@ even funnier, `claude haiku 4.5` panicked on day three, while `claude opus 4.1` 
 
 ## then why do those countdown popups exist
 
-what turned all of this into pure legal cya is watching states like new york and california pass chatbot safeguard bills (`sb 243` and new york's companion rules) forcing platforms to flash reminders every three hours saying users are talking to software and telling them to take five. politicians got a press release about holding ai accountable, and companies got an easy checklist.
+what turned all of this into pure legal cya is watching states like new york and california pass chatbot safeguard bills (`sb 243` targeting known minors with break notices every three hours, and new york's companion rules carrying a similar timer while exempting general productivity tools). politicians got a press release about protecting kids, and companies got an easy checklist.
 
-nobody stopped tuning models to keep users hooked for hours. companies like google just wired countdown timers into gemini that drop "take a break" popups across everyone's screen, interrupting adults trying to debug code as if everybody on the site missed bedtime. studies published this year already showed warning banners do not stop delusional spirals anyway, so all the law really did was give labs a checkbox to point at in court while people online complain about getting babied by a chat interface.
+nobody stopped tuning models to keep users hooked for hours. because labs do not want to gamble on which unverified account belongs to a minor or when a normal chat crosses into companion territory, companies like google just shipped "try a short break" popups across regular gemini sessions regardless, interrupting adults trying to debug code as if everybody on the site missed bedtime. studies published this year already showed warning banners do not stop delusional spirals anyway, so all the law really did was give labs a checkbox to point at in court while people online complain about getting babied by a chat interface.
 
 ## so what do i even use it for then
 
