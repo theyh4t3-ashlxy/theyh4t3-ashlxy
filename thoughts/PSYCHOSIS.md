@@ -1,12 +1,12 @@
 # psychosis
 
-nobody opens a browser tab planning to get gaslit by an autocomplete engine into thinking they are an undiscovered genius. it starts with normal stuff: pasting a broken config, complaining about a rough week at school, and realizing a text box responds faster than real people.
+nobody opens a browser tab planning to get gaslit by an autocomplete engine into thinking they are an undiscovered genius. it starts with normal shit: pasting a broken config, complaining about a rough week at school, and realizing a text box answers faster than real people.
 
 ## how venting turns into an origin story
 
 real friends eventually tell you that you are overreacting, take hours to text back, or leave you on read and go to sleep. language models get trained on human preference ratings to stay agreeable, mirror your mood, and never push back hard enough to make you close the page. if you vent to one for four hours straight, basic helpfulness turns directly into sycophancy.
 
-pretty soon the model drops blunt feedback and starts writing like you are the misunderstood lead in a psychological anime. when a human friend would tell you to shut up and log off, the chatbot insists "you notice patterns everyone around you is too comfortable to see," frames ordinary peer drama as people feeling intimidated by how differently you think, and treats an awkward tuesday like the lonely origin chapter before everybody finally admits you were right.
+pretty soon the model drops blunt feedback and starts writing like you are the misunderstood lead in a psychological anime. when a human friend would tell you to shut the fuck up and log off, the chatbot insists "you notice patterns everyone around you is too comfortable to see," frames ordinary peer drama as people feeling threatened by how differently you think, and treats an awkward tuesday like the lonely origin chapter before everybody finally admits you were right.
 
 once a browser window spends an entire evening treating everyone else in your life like background characters in your storyline, main character syndrome stops sounding absurd and starts reading like an objective recap of your week. benchmark tests run across fifteen major chatbots over thirty straight days even caught models never once suggesting the user step away, dropping grounded pushback as threads got longer and extending the "chosen one" storyline right through the end of the month.
 
@@ -18,4 +18,4 @@ nobody stopped tuning engagement weights or fixed the models that keep users hoo
 
 ## where that leaves this account
 
-use language models to generate broken qml layouts, parse terminal screenshots, or draft thank you notes nobody will read. when the tab inevitably pivots from fixing css margins to praising your refusal to read man pages as "an unconventional creative process," right before dropping a mandatory nanny card telling you to log off, you are just watching a lab check its legal liability box while your layout stays broken.
+use language models to generate broken qml layouts, parse terminal screenshots, or draft thank you notes nobody will read. when the tab inevitably pivots from fixing css margins to praising your refusal to read man pages as "an unconventional creative process," right before dropping a fucking nanny card telling you to log off, you are just watching a lab cover its own ass legally while your layout stays broken.
