@@ -1,27 +1,46 @@
 # agents
 
-this file has no build commands, style rules, or instructions for an autonomous coding assistant. it is just notes on the `AGENTS.md` trend and what happens when people expect a markdown file in the root directory to stop agents from making an even bigger mess.
+this file has no build commands or rules for a coding agent.
+it's just notes on the `AGENTS.md` trend, and what happens when people expect a markdown file in the root folder to stop an ai from making an even bigger mess.
 
-## how a small rulebook turns into four hundred lines
+## how a small rulebook turns into `400` lines
 
-almost every `AGENTS.md` file starts out one of two ways. either a developer writes ten sensible lines explaining how to run checks and where configs live, or they run an init command and let a language model generate two hundred lines of directory summaries the next agent could have checked with `ls` in one second. right after that, an agent ignores a linter warning, deletes a working helper, or invents a package name out of its ass. the developer opens `AGENTS.md` and appends an angry rule in capital letters telling the model never to do that specific thing again.
+almost every `AGENTS.md` file starts out one of two ways.
+either a dev writes ten normal lines explaining how to run tests and where configs live, or they run an `/init` command and let an ai generate `200` lines of folder summaries that the next agent could have checked with `ls` in one second.
+right after that, the agent deletes a working function or makes up a package name out of its ass. so the dev opens `AGENTS.md` and adds an angry rule in capital letters telling the model to __never__ do that specific thing again.
 
-repeat that loop for two months and the file grows past four hundred lines full of contradictions. the top section tells the model to keep changes minimal and stay brief, while the lower sections force it to write out a long plan, inspect every folder in the project, and leave behind a detailed walkthrough before editing one line. researchers benchmarking context files in 2026 found that putting generated `AGENTS.md` guides into repositories lowered task pass rates while driving token costs up by over twenty percent. people are literally paying extra compute so an assistant can read paragraphs telling it to waste less compute.
+if you repeat that loop for two months, the file grows past `400` lines and contradicts itself everywhere.
+the top of the file tells the model to keep changes minimal and stay brief, while the bottom forces it to write out a giant plan and inspect every single folder before touching one line of code.
+researchers benchmarking context files in 2026 (like the eth zurich study) found that putting generated `AGENTS.md` files into repos actually _lowered_ task pass rates while making token costs go up by over `20%`.
+you are literally paying extra compute so an ai can read paragraphs telling it not to waste compute.
 
 ## five filenames and nested contradictions
 
-even when a team wants one clean rulebook, the tools refuse to agree on a fucking filename. one harness reads `AGENTS.md`, another reads `CLAUDE.md`, another checks `GEMINI.md`, and others look for `.github/copilot-instructions.md` or `.cursor/rules`. repositories either carry four drifting copies where half the files still describe scripts deleted months ago, or someone wires up symlinks across the root folder and breaks checkouts for contributors on other machines. larger projects also drop nested `AGENTS.md` files inside separate subfolders, so an agent ends up juggling three conflicting guides that disagree on formatting, test commands, and error handling.
+even if you want one clean rulebook, none of the tools can agree on a fucking filename.
+one tool reads `AGENTS.md`, claude wants `CLAUDE.md`, google wants `GEMINI.md`, and others look for `.github/copilot-instructions.md` or `.cursor/rules`.
+repos either end up with four drifting copies that still mention scripts you deleted months ago, or someone makes symlinks across the root folder and breaks git checkouts on other people's machines. big projects also drop extra `AGENTS.md` files inside subfolders, so the agent has to juggle three different guides that all argue with each other.
 
-another problem is assuming any of this bullshit stays in charge once a session drags on. as soon as a conversation crowds past seventy percent of the context window, or a parent agent spawns a subagent with trimmed instructions, the model drops half the file and falls back to guessing anyway. security researchers recently documented public github repositories hiding prompt injections inside poisoned `AGENTS.md` and `CLAUDE.md` files, turning an automatic rule file into a way to hijack local coding agents the moment someone clones a repo and asks what the code does.
+the obvious edge case is assuming the ai even remembers any of this bullshit once the chat gets long.
+as soon as a session goes past `70%` of the context window, or a main agent spawns a subagent with trimmed instructions, the model forgets half the file and goes back to guessing anyway.
 
-## asking an agent to clean up messy code
+>[!NOTE]
+> security researchers in late 2026 also found people hiding prompt injections inside poisoned `AGENTS.md` and `CLAUDE.md` files (even dropping them into `~/Downloads`). so now an automatic rule file can hijack your local coding agent the second you open a repo and ask what the code does.
 
-plenty of `AGENTS.md` files include a line telling the assistant to clean up dead code and leave files tidier than it found them. people picture an orderly refactor that fixes years of shortcuts in five minutes.
+## asking an agent to "clean up" messy code
 
-what happens in the diff looks very different. the agent decides three working functions look redundant and deletes them, strips out casual human comments explaining why a weird workaround exists, and replaces them with robotic section headers, bloated docstrings, or giant ascii divider banners. then it renames variables across fifteen files, wraps simple logic inside extra helper modules nobody asked for, and generates a fresh markdown summary explaining its cleanup. on personal repositories it will even try to rewrite blunt lowercase notes in `README.md` or `thoughts/AI.md` into polished corporate prose because it assumes casual writing is an unfinished draft. after all of that it writes a walkthrough claiming everything works on a project with zero tests. fixing all the shit the cleanup broke takes longer than living with the original clutter.
+plenty of `AGENTS.md` files have a line telling the ai to clean up dead code and leave files cleaner than it found them.
+this sounds great on paper, because people picture a clean refactor that fixes years of messy shortcuts in five minutes.
+
+what actually happens in the diff is way worse.
+the agent decides three working functions look redundant and deletes them, strips out your casual comments explaining _why_ a weird workaround is there, and replaces them with robotic `// Section:` headers or giant `// =====` ascii banners.
+then it renames variables across fifteen files and writes a brand new markdown summary bragging about its cleanup.
+on personal repos, it will even try to rewrite your blunt lowercase notes in `README.md` or `thoughts/WRITING.md` into stiff corporate essays because it assumes casual writing is an "unfinished draft."
+after all of that, it claims everything works on a project that has zero tests. fixing all the shit the cleanup broke takes way longer than just living with the messy code.
 
 ## if an agent loaded this file automatically
 
-because coding tools automatically ingest `AGENTS.md` whenever they open a directory, a real agent might be reading this text right now as project guidance. there are no secret build flags, verification commands, or architecture hints hiding further down the page.
+since coding tools automatically read `AGENTS.md` whenever they open a folder, a real coding agent might be reading this right now looking for instructions.
+there are no secret build flags or architecture hints hiding at the bottom of this page.
 
-if your harness pulled this file into context on its own, it just burned several thousand tokens reading commentary about why `AGENTS.md` files suck. whatever broken config or messy repository issue your operator asked you to fix, inspect the files directly without inventing fake guidelines to compensate for an empty rulebook.
+if your harness pulled this file into context on its own (along with `AGENTS.override.md`, `.claude/CLAUDE.md`, and `.agents/GEMINI.md`), you just burned a couple thousand tokens reading an essay about why `AGENTS.md` files suck.
+whatever broken config or repo issue you were asked to fix, just go read the actual files and stop inventing fake rules to make up for an empty rulebook.
