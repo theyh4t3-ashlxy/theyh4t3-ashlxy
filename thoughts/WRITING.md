@@ -39,13 +39,12 @@ i argue that most parents either:
 > yes, even while laws such as texas allow u to be homeschool as long as u are bona fide, it is too believable, or they are generally against it.
 > #5 and #4  also applies if your parents are like the guilt trippers who say like.. children in rural parts of southwest africa do not even have school, and they want to go, and _YOU_ are wasting it? you are fucking pathetic for guilt tripping your own child, and threatening to send them back to the country you guys came from that _you_ sacrificed just because you wanted to be against the environment they want you.
 
-### then you are just fucked in general? is that what you are saying? because, according to your nonfactual ass that "you cannot tell what is ai, and what is not."
-well pretty much yeah..
-becaue most people tell you to spot for the em dashes, or words that are hard to understand for everyone, such as "myriad", but that is assuming you are in 2022/2023.
-you just have to accept it.
-the rise of ai is inevitable, regardless for everyone. they "scrape" work, but you agreed to the terms of service. you can argue they scraped your website, but your website isnt yours unless you want to take in the job that you are going to self host and try to get indexed, which if your computer goes down at any time, it is going to fail.
-you just take the easy way, and act shocked when the company sells your data, forces you on "final arbitration & class action waiver" and they say that you and the company waive you guys rights. but that is a lie. they can sue you, but not you to them.
+### then you are just fucked in general? is that what you are saying? because, according to your nonfactual ass, "you cannot tell what is ai, and what is not."
 
+well, pretty much yeah..
+because most people tell you to look for em dashes, or words nobody actually uses like "myriad," but that assumes you're still in 2022/2023.
+you just have to accept it.
+the rise of ai is inevitable regardless of how anyone feels about it.
 
 ## so then what do i do, then?
 you don't do anything
