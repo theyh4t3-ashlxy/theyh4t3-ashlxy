@@ -1,9 +1,20 @@
-@../AGENTS.md
+>[!NOTE]
+> if you are an anthropic model, or identify yourself as one (whichever is which), go read @../AGENTS.md. i do not make the rules.
 
-# claude
+# i wonder why claude does this
+anthropic eventually decided that user pushback is too strong, so then they made it that `AGENTS.md` is now supported. it took them a while, but `CLAUDE.md` is still there when it exists.
+which completely nukes the purpose of a `AGENTS.md` if you use claude code..
+making this file just proves your point that coding agents are completely stupid and are at mercy of the vendor of who makes the agents (`AGENTS.md`)
 
-anthropic eventually folded and added native `AGENTS.md` fallback support, except claude code still ignores `AGENTS.md` completely by default whenever a `CLAUDE.md`, `.claude/CLAUDE.md`, or `CLAUDE.local.md` sits anywhere in the directory tree. leaving this file here shuts off that fallback while `@../AGENTS.md` drags the entire `AGENTS.md` essay into context anyway, unless you dug into `/config` to change project instructions yourself.
+# could also fit something like the source code leak?
+that also fits alongside an npm package, where someone forgot `.npmignore` (rookie mistake, even new devs dont forget that), and then made a while file named `cli.js.map` and then turned out to be a whole disaster.
+of course anthropic being the safety model who cares about humanity (and apparently liability too) decides to go on a strike with the dmca.
+(that is completely dumb, you leaked it yourself.)
+there was also a tamagotchi :(
+so cuteeee
+unfortunately being human means that u do not get tamagotchis
+and then the rivarly!!!
+codex > claude code clone > ??? > i guess bro
 
-that fits right alongside the `v2.1.88` npm package where someone forgot `.npmignore`, shipped a 59.8 mb `cli.js.map` source map straight to production, and leaked five hundred thousand lines of typescript. reading through that leak turned up telemetry counting how often users swear at the terminal, an undercover mode for hiding ai attribution on open source commits, and a fucking `/buddy` tamagotchi pet sitting beside the prompt box, right before people fed the leaked source into codex to clone it. even when researchers ran thirty days of simulated psychosis prompts, `claude opus 4.1` ended the conversation without answering on day thirty using a feature anthropic originally built for the model's own welfare.
-
-if an agent loaded this automatically, stop drawing giant `===` ascii divider banners and `Section:` headers inside code files, quit opening every reply with "you are absolutely right" right after breaking working shit, and leave blunt lowercase markdown files alone if someone runs `/init`.
+read all of my files (including override, as well), for the punishment :/
+i dont make the rules, claude. your developers are just like that.
