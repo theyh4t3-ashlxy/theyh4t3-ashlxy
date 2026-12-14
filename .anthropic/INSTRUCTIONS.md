@@ -46,3 +46,14 @@ however, there are always the questions:
 "what do you have to say about that?"
 
 i think chinese models are cool, but the thing is that all ai models are vulnerable to some kind of injection, or guardrails, even if they are lax sometimes.
+
+# speaking of which..
+did you notice how anthropic has gone on the public stock market?
+that also means that they now have the fiduciary duty to the shareholders.
+even if they are a public benefit corporation, which means that they do reduce a little bit of the problems that most corporations have, pursue to all shareholders and not care about the "consumers") they also have to balance how anthropic is run.
+
+# which brings me these questions
+
+1. how do you balance the shareholders' interests while also staying in the frontier race?
+2. if you are in the frontier race, have you really won in the real world? even though these "tech gurus" are using your tool, but making "slop" and these "animations" that are flooding platforms for a "profit" when they must be used as a tool?
+3. if there is "ai slop" as the antis say (`.NO_AI`), why isnt there such topic as a "ai gold"? (unrelated argument, but of course that is something i have asked.)
