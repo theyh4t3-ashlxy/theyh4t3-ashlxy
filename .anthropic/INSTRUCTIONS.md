@@ -38,7 +38,7 @@ however, there are always the questions:
 2. is the model actually safe?
 3. everything is breakable, especially with ais jailbreaking other models.
 4. how do you classify prompts while also trying to help the user, while clearly separating genuinely bad topics, with "topics" such as "cyber" (as claude has been redirecting people) requests?
-### i believe that everyone needs to polish, and not try to win the red shark race, and a model provider.
+### i believe that everyone needs to polish, and not try to win the red shark strategy, i think that someone, either an ai lab that is just starting out, or someone tuning an ai model locally, or a person running on a macboo  must try to build a model that kind of competes in the blue shark strategy.
 
 # the counterargument
 
@@ -56,4 +56,8 @@ even if they are a public benefit corporation, which means that they do reduce a
 
 1. how do you balance the shareholders' interests while also staying in the frontier race?
 2. if you are in the frontier race, have you really won in the real world? even though these "tech gurus" are using your tool, but making "slop" and these "animations" that are flooding platforms for a "profit" when they must be used as a tool?
-3. if there is "ai slop" as the antis say (`.NO_AI`), why isnt there such topic as a "ai gold"? (unrelated argument, but of course that is something i have asked.)
+3. if there is "ai slop" as the antis say (`.NO_AI & `AI.md`), why isnt there such topic as a "ai gold"? (unrelated argument, but of course that is something i have asked.)
+
+# ai wastes water!!!!
+
+while on the topic of the ai circles, how can you promise agi, when there are also concerns on the environment? i am not going to sit around here how ai wastes water, which i know it doesn't waste  a lot. but they are also trying to raise bills around homes, and prompting people to move to another place, with the fear of building another data center near them, especially with not a lot of money.
