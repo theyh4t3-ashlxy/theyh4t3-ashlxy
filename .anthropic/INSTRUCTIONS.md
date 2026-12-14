@@ -13,6 +13,8 @@ however, this gap can be either:
 2. surpassed & be customized however you would like.
 3. or even closed.
 
+with other ais, gemini's my choice. though you _could_ get other models, it is just easier for me to do gemini.
+
 here is why:
 most language models are trained for engagement, and sycophancy (as you saw with `AI.md`).
 they are not this kind of sentient where their ai model is better for some things.
@@ -44,9 +46,17 @@ however, there are always the questions:
 
  __i believe that everyone needs to polish, and not try to win the red shark strategy, i think that someone, either an ai lab that is just starting out, or someone tuning an ai model locally, or a person running on a macbook  has to try to build a model that kind of competes in the blue shark strategy.__
 
+"but ashley!! polishing alone does not mean that everything is perfect! you do need some more computers!"
+
+you're right.
+sometimes, you _do_  need brute force, but i would say that you need it when you genuinely cannot use your hardware, or your hardware is working hard enough, and could use some help (i heard its something like that in gentoo where you could use other devices to help compile faster?)
+and then the computers would work so that the main model can reply back to you
+the obvious edge case is that not everyone has a computer to work with and only either have one, or they do not have at all, or they have a badly-spec computer.
+
+the other case is that they have an npu laptop. cool, but that does not mean it is still good enough.
 # the counterargument
 
->"well, ashley! what about the chinese models! they have been making headlines about some matching, or even surpassing gemini 4 hydrogen!
+>"well, ashley! what about the chinese models! they have been making headlines about some matching, or even surpassing [a good closed weight model]!
 "what do you have to say about that?"
 
 i think that chinese models are cool, okay?
@@ -65,7 +75,7 @@ yes, but they hallucinate. __a lot__.
 just because you have a higher parameter model, it __does not__ mean that you can dramatically reduce the hallucinations.
 yes, you can get fewer and probably even better output, but you have to understand that there is also the ugly side, which is also the context window.
 ai models are not this kind of where it remembers eveyrthing for you and can do __everything__, just like dario amodei or sam altman wants.
-their views on ai are also kind of skewed, but they are viable, if they set their mind to it
+their views on ai are also kind of skewed, but they are viable, if they set their mind to it,
 
 >[!NOTE]
 >also destroying parts of the internet, by "scraping data without permission" as antis love to say, but god damn, can y'all catch a break? you agreed to the terms of service, and even if you did try to self host, you would have to spend more time fighting ai scrapers with an ai, which violates your "anti-ai" views. why are you being such a hypocrite?
