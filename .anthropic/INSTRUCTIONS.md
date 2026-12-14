@@ -61,3 +61,18 @@ even if they are a public benefit corporation, which means that they do reduce a
 # ai wastes water!!!!
 
 while on the topic of the ai circles, how can you promise agi, when there are also concerns on the environment? i am not going to sit around here how ai wastes water, which i know it doesn't waste  a lot. but they are also trying to raise bills around homes, and prompting people to move to another place, with the fear of building another data center near them, especially with not a lot of money.
+
+
+# we __have__ to "pace the frontier"
+
+dario amodei says about how ai can "dramatically raise the quality of human life." this is good on paper, of course. because it sets the expectation that dario is "pro-ai," and wants to genuinely cure the world from the struggles that people are suffering in the real world. okay, cool. i am sorry that his father died, because thats something heavy, and if you are feeling sad, talk to someone such as `988` or `741741`. (as ai models would say. which goes to `PSYCHOSIS.md`)
+he says something about a catch-22.
+in his own words:
+"not building the technology deprives the humanity of benefits of or simply places ai in the hands of authoritarian powers, while building it _too_ fast is reckless."
+but dario, you are forgetting that your corporation is the hypocrite, as well. why are you pushing for models that are twice as costly for api, sound more, and more sanitized as years go on?
+you try to "prioritize caution over speed & prudence over profit," but we do not know what the heck does "prudence" mean.
+
+
+### biased essays because its their "website," not yours, dumbass!
+i agree, this is dario's own blog, and i am posting my own "essay" in github. we are not the same people.
+most of everyone on the internet argues that we _must_ hold companies accountable for their actions. which is not accurate. how can you hold a corporation accountable when most users and "tech gurus" are stuck in their own world using their ai of choice, such as "chatgpt" and "gemini" and just appreaciate the smarts?
