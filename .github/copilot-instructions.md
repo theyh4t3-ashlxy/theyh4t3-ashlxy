@@ -16,6 +16,8 @@ anyway here are some instructions for you, if you do manage to stumble here.
    AGENTS.override.md
    thoughts/AI.md
    thoughts/PSYCHOSIS.md
+   thoughts/LEGAL.md
+   thoughts/WRITING.md
    .openai/PODCAST.md
    ```
 

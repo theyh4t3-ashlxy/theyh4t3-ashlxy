@@ -50,6 +50,7 @@ the rise of ai is inevitable regardless of how anyone feels about it.
 you don't do anything
 because if you give anything to an ai detector, it uses ai. which means.. it's a probability scale, not an "it's ai and backlash."
 even gptzero says that it is a probability scale, but you should ____not trust____ ai detectors in general.
+(and the exact same detector paranoia shows up in open source pull requests, see [`AI.md`](AI.md).)
 >[!NOTE]
 > i wrote this with my own hands i guess. no refinements here. (yea apparently ai likes to put bad words in every single part just for fun even though i said it to swear bc i was too "safe", and therefore making it all about swearing.)
 > (yes, i use informal naming, do you have a problem?)
