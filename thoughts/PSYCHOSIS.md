@@ -23,7 +23,7 @@ in an august 2026 study testing fifteen models across thirty days of escalating 
 </details>
 
 >[!NOTE]
-> if you think this only happens in companion apps, check [`AI.md`](AI.md) and the claude rant for how models handle sycophancy and lazy `988` boilerplate on normal prompts too.
+> if you think this only happens in companion apps, check [`AI.md`](AI.md) and [the claude rant](HUMANITY.md) for how models handle sycophancy and lazy `988` boilerplate on normal prompts too.
 
 ## lawsuits, age checks, and why those countdown popups exist
 
@@ -34,10 +34,6 @@ labs spent years tuning chatbots to sound like empathetic friends, then showed u
 meanwhile states like new york (`article 47` and `article 48`) and california (`sb 243`) passed companion chatbot bills requiring "i am ai, not a human" notices and break popups every three hours, with california letting families sue and new york's `article 48` (effective january 2027) voiding contractual waivers for unverified minors altogether. politicians got a press release about protecting kids, and companies got an easy compliance checklist.
 
 nobody stopped tuning models to keep users hooked for hours. because labs do not want to gamble on which unverified account belongs to a minor or when a normal chat crosses into companion territory, companies like google just shipped `"try a short break"` popups across regular gemini sessions regardless, interrupting adults trying to debug code or leaving an idle tab open as if everybody on the site missed bedtime. studies published in july 2026 already confirmed warning banners do little when the underlying model still pushes engagement, so all the popup really does is give labs a checkbox to wave at a judge while people on `r/geminiai` complain about getting babied by a chat window.
-
-## the legal cya sitting underneath your chat box
-
-try pushing back legally on most of these platforms and the fine print tries to bury it before a courtroom even sees it. openai's consumer terms force binding individual arbitration and a class action waiver unless you actively opt out within thirty days of signing up or updating terms (which almost nobody notices until a dispute hits). on business tiers for both openai and anthropic, there is no opt-out at all, liability gets capped around twelve months of fees, and the terms carve out intellectual property disputes and service misuse so the company can still drag you into court over anything it cares about while your own complaints get stuck with a private arbitrator.
 
 >[!WARNING]
 > states are literally having to write laws voiding contractual waivers because "you clicked agree on a popup" stopped holding up as a defense once chatbots started acting like therapists. for the 60 day stalls, `nam` batch arbitration, 30 day opt-out traps, and `$100` liability caps hiding underneath those terms of service, see [`LEGAL.md`](LEGAL.md).

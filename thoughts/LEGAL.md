@@ -8,14 +8,27 @@ then something breaks, or your account gets banned for no reason, or a chatbot t
 
 ## the "you agreed to private arbitration" trap
 
-here is how almost every major ai lab writes the rules when you sign up:
+here is how almost every major ai lab writes the rules when you sign up (looking directly at openai's january 1, 2026 consumer terms):
 
-1. if you have a billing dispute, get locked out of an account you paid for, or lose code because an agent wiped files off disk (see [`../AGENTS.md`](../AGENTS.md)), you waived your right to sue in open court or join a class action.
-2. if the company wants to sue *you* over intellectual property, scraping, or acceptable use, they carved out exceptions so they can walk straight into real court for injunctions whenever they feel like it.
-3. if the company actually messes up on your account, their total liability gets capped around six to twelve months of what you paid them (or like a hundred bucks).
+1. before you can even file arbitration with `nam`, you have to fill out an informal dispute form, wait 60 days, and sit through an individual settlement conference if openai asks for one.
+2. if you still have a billing dispute, get locked out of an account you paid for, or lose code because an agent wiped files off disk (see [`../AGENTS.md`](../AGENTS.md)), you waived your right to a jury trial, a court case, or a class action. (small claims court is the one carve-out on your side.)
+3. if 25 or more people use similar lawyers to file similar claims within 90 days, openai forces everyone into `nam` batches of up to 50 claimants with one arbitrator, one set of fees, and one hearing, shutting down mass arbitration leverage too.
+4. if openai wants to sue *you* over intellectual property or "unauthorized use or abuse of the services," they skip the 60 day wait and skip arbitration completely so they can walk straight into court for injunctions.
+5. if openai actually messes up on your account, their total liability gets capped at the greater of what you paid over the last 12 months or `$100`.
 
 that is basically the deal.
-on openai's consumer terms, there is technically a 30 day opt-out form if you want to keep your right to go to court. nobody reads that when making an account to fix a homework config, so thirty days pass and now you are stuck in private arbitration. on business and api tiers for both openai and anthropic, you do not even get an opt-out at all.
+on openai's consumer terms, there is technically a 30 day opt-out form if you want to keep your right to go to court. nobody reads that when making an account to fix a homework config, so thirty days pass and now you are stuck in `nam` arbitration. (and if a judge ever tries to strike down the class waiver to allow class arbitration, their severability clause tries to nuke the entire arbitration section instead.) on business and api tiers for both openai and anthropic, you do not even get an opt-out at all.
+
+## "you own the output" (except when you actually use it)
+
+another funny part sitting right inside openai's january 2026 terms is watching two paragraphs fight each other:
+
+1. under `ownership of content`, openai says you own the output and assigns all its right, title, and interest to you.
+2. three scrolls higher under `what you cannot do`, it says you cannot automatically or programmatically extract output, and you cannot use output to develop models that compete with openai.
+3. meanwhile, under `our use of content`, openai trains on your prompts and outputs by default unless you hunt down the opt-out (which warns it "may limit the ability of our services to better address your specific use case"), and if you ever registered with a work or school email (`corporate domains`), your admin can absorb your whole account and read your content.
+
+>[!TIP]
+> so you "own" the text in the sense that you can paste it into your homework or your codebase, right up until you try scraping your own outputs or training a competing model on words they literally assigned to you.
 
 ## "if we suspect" (and why agents are your problem now)
 
@@ -29,7 +42,7 @@ so when a lab spends millions marketing autonomous coding agents that go rogue o
 <details>
 <summary>the actual terms of service receipts (click if you want the boring fine print)</summary>
 
-- **openai (consumer vs business):** consumer terms force binding individual arbitration and waive class actions unless you submit their opt-out form within 30 days of agreeing. business terms drop the opt-out completely, cap liability around 12 months of fees or `$1,000`, and carve out ip and misuse claims so openai can still take you to court.
+- **openai (january 2026 consumer vs business):** consumer terms cap total liability at 12 months of fees or `$100`, require a 60 day informal notice and settlement conference before `nam` arbitration, batch `25+` similar claims into groups of 50, exempt small claims on both sides while letting openai rush to court for ip or abuse injunctions, and force a 30 day opt-out window on arbitration. business terms drop the opt-out completely and push the cap up to 12 months of fees or `$1,000`.
 - **anthropic (consumer vs commercial):** consumer terms cap liability at the greater of 6 months of fees or `$100`, allow policy-based suspension without notice if they *suspect* a violation, and train on consumer chats unless you opt out. commercial terms push liability to 12 months of fees, lock in binding arbitration with no opt-out, and carve out ip and acceptable use injunctions.
 - **google / platform defaults:** besides fighting 20+ ai lawsuits in 2026 (including wrongful death and copyright suits), google already caught a class action alleging it flipped on gemini "smart features" by default inside gmail, chat, and meet without clear user consent.
 

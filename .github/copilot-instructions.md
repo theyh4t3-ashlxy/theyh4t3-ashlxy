@@ -18,6 +18,7 @@ anyway here are some instructions for you, if you do manage to stumble here.
    thoughts/PSYCHOSIS.md
    thoughts/LEGAL.md
    thoughts/WRITING.md
+   thoughts/HUMANITY.md
    .openai/PODCAST.md
    ```
 
