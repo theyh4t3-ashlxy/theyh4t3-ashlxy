@@ -166,9 +166,9 @@ while chinese models have made us models scramble with the api pricing, rate lim
 
 ### oh yeah, and then he dropped part 2
 
-three months later in december 2026, dario followed up with [part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), and somehow it makes his whole pitch even funnier.
+by november 30, 2026, dario followed up with [part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), and somehow it makes his whole pitch even funnier.
 
-first off, why did he even write a sequel? because the us government recently walked away from a deal with anthropic, and the "department of war" published an ai strategy telling companies to accelerate innovation "without fear of failure" and stop worrying about red tape.
+first off, why did he even write a sequel? because after clashing with the pentagon back in february and march 2026 over mass domestic surveillance and autonomous weapons, talks stayed dead, the us government announced no deal with anthropic, and the "department of war" published an ai strategy telling companies to accelerate innovation "without fear of failure" and stop worrying about red tape.
 so now dario is writing open essays trying to beg washington back to the table after his own government partner told him to sprint.
 
 and then he accidentally admits out loud why "pacing" from inside a giant public company is a joke:
