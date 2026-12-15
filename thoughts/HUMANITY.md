@@ -164,6 +164,36 @@ you try to:
 you try to "prioritize caution over speed & prudence over profit", but we do not know what the heck "prudence" means when your safety plan leans on export bans and distillation crackdowns that conveniently protect your lead. why do "caution" and "prudence" always seem to land on policies that lock out cheaper competition? please enlighten us on the ai slop words that you have used. (or the lack of ai.)
 while chinese models have made us models scramble with the api pricing, rate limits, or many other things, labs have to balance what one does with their model because they cannot underprice it too much, or they lose money. they overprice it, and nobody is going to use it. if you price in the middle, you might get some people, but you are going to get some people skeptical. (such as deepseek)
 
+### oh yeah, and then he dropped part 2
+
+three months later in december 2026, dario followed up with [part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2), and somehow it makes his whole pitch even funnier.
+
+first off, why did he even write a sequel? because the us government recently walked away from a deal with anthropic, and the "department of war" published an ai strategy telling companies to accelerate innovation "without fear of failure" and stop worrying about red tape.
+so now dario is writing open essays trying to beg washington back to the table after his own government partner told him to sprint.
+
+and then he accidentally admits out loud why "pacing" from inside a giant public company is a joke:
+
+> "even if companies wanted to slow down, they cannot. even my own company, anthropic, recently underwent an ipo, in part because we believe this is necessary to compete at the frontier."
+
+read that sentence twice.
+two months after taking anthropic public at `$1.5` trillion to raise more capital to race harder, he is literally telling you private companies cannot hold back on their own, and then pointing at anthropic's "new claude mythos model" as proof that recursive self-improvement is accelerating fast.
+the exact same `claude mythos` model anthropic gates to vetted enterprise and cyber contracts while regular users get lectured on basic linux commands.
+
+> "well, ashley!! in part 2 he literally separates accelerating ai deployment from accelerating frontier model training!!"
+
+okay, cool. notice how convenient that split is, though?
+keep pushing commercial ai deployment into every company, factory, and government agency as fast as possible (gotta justify that `$1.5` trillion valuation somehow), while asking regulators to put speed limits on frontier training runs and crack down on "unauthorized distillation" so lagging rivals stay locked out.
+
+even better, compare part 1 and part 2 on china: in september he argued export bans and distillation crackdowns could widen a 3 to 5 year us lead. by december he says there is a "vanishingly small chance" the us keeps a commanding lead anyway, so now he wants bilateral datacenter chip monitoring with china because neither side can trust the other's word.
+
+and my absolute favorite line in the entire post is where he pitches a federal framework for:
+
+> "holding ai companies legally and financially liable if their models cause major real-world harm" so that "companies can't just pass the risk onto the public."
+
+dude, go read your own terms of service first (see [`LEGAL.md`](LEGAL.md)).
+anthropic's consumer terms cap liability at six months of fees or `$100`, commercial terms lock businesses into binding arbitration with zero opt-out, and your updated agent policy explicitly shifts responsibility onto *users* for whatever an autonomous agent does through tools or browsers.
+telling congress to stop labs from "passing the risk onto the public" while your own contract hands every risk straight back to the customer is peak silicon valley pr.
+
 # they are biased essays because its their "website," not yours, dumbass!
 i agree, this is dario's own blog, and i am posting my own "essay" on github. we are the same people, except one man has an entire domain to himself, and i am running on a website run by microsoft corporation, the very same company that builds windows, which has fiduciary duty, meaning ai is the hottest thing. (remember `copilot-instructions.md`?)
 
