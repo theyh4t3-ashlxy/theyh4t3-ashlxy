@@ -1,76 +1,119 @@
 # the ai writing epidemic
 
-most people say that ai detectors are accurate. which can also be a problem, because articles from the 1990s are __obviously__ not written by ai.
-these days, anything is made with ai, such as writing. tell it to write it in your own voice, but of course give it your draft first, as ai does not know how you sound like until you do. your prompts do not mean anything, as you do not want an "informal" essay and having your teacher giving you an F (or a `0%` in states such as texas.)
-suddenly, gpt0 is now saying it's all human!
+everyone swears ai detectors are accurate right up until they flag articles from the 1990s as chatgpt.
+meanwhile, feed an ai your own draft first so it locks onto your voice, tell it to skip the corporate polish so your teacher does not think you cheated (or hand you a `0%` in states like texas), and suddenly `gptzero` swears a human wrote every word.
 
 ## schools
-the most common is ai in schools. the echo chambers say that ai has ruined thinking because students are thinking much less, and give their work to an ai.
-i argue that this is actually wrong, though. most teachers are given out the work to pass out to the students, which the students do an ai, which the ai in your detector, such as "turn it in," or "gpt0," says it's ai generated. even though you have spent weeks, or even months.
-now most people would say that "you can just enable version history and tell and show the teacher that you have been working on it"
-the obvious edge case is that you _did_ use ai, but you used it for drafting, and then you heavily edited, using your voice, and you copied and pasted it. the other edge case is that when you use ai, but you paste the text in chunks, or write the ai's sentences at your typing speed.
-this sounds good on paper until you realize that you just.. used ai?!
-therefore, you are going against your teachers "no ai policy", and now you are fucked.
-ai models love to say that "learning needs friction, because they build memory when you do worksheets," or you make "synthesis." (even i don't know what that ai slop word is.) or "structured thinking." this sounds plausible on paper, i agree with this.
-however, there are edge cases such as.. students who have disabilities such as learning, down syndrome, or autism, or other things.
-students cannot "learn" in an environment that is hostile against them, whether it is other students making fun of you, or you ask "why?" in an environment that is arbitrary.
-or rather the new kid effect where you are new to the school, so everyone gets the right to clown on you. and the social consequences you do later on the line.
-there will be an extension that claims to fix student cheating, and they say like.. recording when you wrtite and then proving it to the teacher that "yes your student did not use ai" (they have)
-and why would you punish a student for the mistake that you are policing them at all times? is it because you want to protect your ego? the school funding? to "test if i have been teaching you guys properly"? (that is pr).
+
+the loudest echo chamber right now is schools.
+everyone repeats that "ai has ruined students' thinking!!" because kids dump their homework straight into a chatbot.
+
+<details>
+<summary>the actual "ai rots your brain" studies people keep waving around (2025 and 2026 receipts)</summary>
+
+- **mit media lab (june 2025, 54 people):** hooked writers up to eeg sensors and found the chatgpt group had weaker brain connectivity than search or brain-only writers. except it was a tiny preprint where only 18 people finished session 4, and the people who wrote on their own *first* and used chatgpt *second* (`brain-to-llm`) kept high brain activity and memory recall.
+- **china secondary school study (june 2026, 26,811 students):** over 30 months, students using ai got 18% higher homework scores in 30% less time, then watched their closed-book exam scores drop 20% because they offloaded the practice work.
+- **microsoft and cmu (2025, 319 workers):** 62% admitted doing less critical thinking on routine, low-stakes tasks when they trusted ai, while workers confident in their own skills questioned ai output 27% more.
+- **gerlich (2025, 666 people) & rand (march 2026):** younger users offloaded the most, while students told rand they worry about critical thinking mostly because schools give zero clear rules on what is even allowed.
+
+</details>
+
+> "well, ashley!! that mit study literally proved chatgpt melts your brain!!"
+
+did you read past the headline?
+even in that 54 person preprint, people who thought through a draft first and touched chatgpt second kept normal brain activity.
+and nobody ever asks *why* 26,811 kids or 62% of office workers are offloading routine tasks in the first place.
+hand out recycled worksheets and dead five paragraph templates from 2012 (while half the teachers run ai rubric graders on their end), and students treat it like a factory chore and dump it in a prompt box.
+worse, plenty of kids *do* spend weeks writing an essay themselves, turn it in, and get flagged by `turnitin` or `gptzero` anyway.
+
+> "well, ashley!! cant you just turn on 'version history' in google docs and prove you worked on it?!"
+
+sure, on paper that fixes everything. until you look at how people actually write:
+
+1. **the offline markdown writer:** you wrote your whole draft in obsidian, neovim, or a plain `.md` file and pasted it into google docs at the end, so your revision history looks like one giant chatgpt dump.
+2. **the honest brainstormer:** you used ai for an outline, rewrote every paragraph in your own voice, and pasted chunks over. congratulations, you still tripped a keystroke extension and now you are fucked under a blanket "no ai" rule.
+3. **the autistic, esl, or grammar-checker writer:** structured phrasing, dictation tools, screen readers, or cleaning up weak english with grammar tools lowers perplexity, so probability models assume a robot typed it (same reason real human translators get auto-banned in [`AI.md`](AI.md)).
+4. **the 1990s / template false positive:** detectors routinely flag old essays, legal text, or teachers' own rigid prompt templates because stiff school rubric writing already sounds like an llm.
+5. **the second-monitor retyper:** anyone who actually wants to cheat just leaves chatgpt open on another screen and types it out at 65 words a minute, sailing straight past `draftback` and `brisk` while offline writers take the hit.
+
+>[!WARNING]
+> so if you write offline, edit too cleanly, or brainstorm honestly, surveillance tools catch you. if you type robot words manually at human speed, you pass. great system guys!!
+
+# learning needs friction!
+
+ai models (and teachers) love repeating that:
+> "learning needs friction, because worksheets build memory," or you make "synthesis." (even i do not know what that ai slop word means.) or "structured thinking."
+
+sure, struggling through hard material helps you learn.
+except what happens when the student has a learning disability, down syndrome, or autism?
+or when the classroom is hostile, asking "why?" gets mocked, or you have the "new kid effect" where everybody clowns on you and follows you with social fallout for months?
+when nobody in the building answers a question without laughing in your face, an autocomplete tab at 11pm is literally the only tutor around that stays patient.
+
+> "well, ashley!! just record every keystroke with a browser extension so teachers know nobody cheated!!"
+
+they already built extensions for that, and look at what you are actually doing: punishing students just because you want to police them at every second.
+is it about protecting teacher ego? school funding? proving "yes, i actually taught you guys properly" (pure pr)?
 i do not believe you.
 
-### "it's not about abandoning school, but changing the model" (it's not x, it's y)
+### ~~"it's not about abandoning school, but changing the model"~~ (it's not x, it's y)
 
-ai models make it sound simple on paper, such as process-based grading, oral defenses, or problem solving on the whiteboard.
-this all sounds great on paper, but the teacher is still underpaid. and the teacher is wasting their energy for students who are checked out.
-and the students still do not get paid. you get paid in "learning" and "gpa" in high school.
+(yes, chatbots literally phrase every school reform slogan like `"it's not X, it's Y"` every single time.)
+models pitch process-based grading, oral defenses, and whiteboard check-ins like teachers have infinite hours and get paid six figures.
+meanwhile teachers are already underpaid and burned out dealing with kids who are checked out, and high schoolers get paid in "learning" and a `gpa`.
 
-there also other models, such as homeschooling, private schools, or programs that let you "learn" in your own pace.
-i argue that most parents either:
+> "well, ashley!! if normal school sucks so much, why dont parents just homeschool or pick private programs where you learn at your own pace?!"
 
-1. are working corporate cubicle jobs (not everyone.)
-2. view it as a "rite of passage" and you just have to focus on school rather than "socialism" (which goes back to [`schools`](WRITING.md#schools))
-3. you need opportunities that [x] [y] or [z]
-4. your parents are immigrants, and they do not allow you, because the opportunities that the "united states" gives you are "unmatched."
-5. generally do not care about it
+because in the real world, most parents fit into at least one of these:
 
+1. working corporate cubicle jobs with zero time to teach during the day (not everyone, obviously.)
+2. treating school as a mandatory "rite of passage" over "socialism" (which loops right back to [`schools`](#schools))
+3. needing ap classes, dual credit, sports, college counselor letters, or free daytime supervision while parents are at work
+4. immigrant parents locking you in because the opportunities in the "united states" are supposedly "unmatched"
+5. generally not caring enough to change anything
 
->[!NOTE]
-> yes, even while laws such as texas allow u to be homeschool as long as u are bona fide, it is too believable, or they are generally against it.
-> #5 and #4  also applies if your parents are like the guilt trippers who say like.. children in rural parts of southwest africa do not even have school, and they want to go, and _YOU_ are wasting it? you are fucking pathetic for guilt tripping your own child, and threatening to send them back to the country you guys came from that _you_ sacrificed just because you wanted to be against the environment they want you.
+>[!CAUTION]
+> even in states like texas where homeschooling is legally treated like an unaccredited private school as long as it is bona fide, parents still freeze up over college fears or reject it outright.
+> #4 and #5 also hit hard when parents pull the guilt trip about children in rural southwest africa wanting school while _YOU_ "waste" it. guilt tripping your own child and threatening to send them back to the country you sacrificed to leave just because they hate a broken environment is fucking pathetic.
 
-### then you are just fucked in general? is that what you are saying? because, according to your nonfactual ass, "you cannot tell what is ai, and what is not."
+### then you are just fucked in general? because "you cannot tell what is ai, and what is not."
 
 well, pretty much yeah..
-because most people tell you to look for em dashes, or words nobody actually uses like "myriad," but that assumes you're still in 2022/2023.
-you just have to accept it.
-the rise of ai is inevitable regardless of how anyone feels about it.
+everyone yelling "look for em dashes and the word 'myriad'" is still living in 2022 or 2023.
+give a modern model three paragraphs of your own writing and it drops right below detector thresholds anyway (see [`HUMANITY.md`](HUMANITY.md)).
 
 ## so then what do i do, then?
-you don't do anything
-because if you give anything to an ai detector, it uses ai. which means.. it's a probability scale, not an "it's ai and backlash."
-even gptzero says that it is a probability scale, but you should ____not trust____ ai detectors in general.
-(and the exact same detector paranoia shows up in open source pull requests, see [`AI.md`](AI.md).)
+
+you do nothing.
+running text through an ai detector just runs another probabilistic guess over your words, and even `gptzero` admits it is a probability scale.
+yet schools wave a random confidence percentage around like courtroom proof while ai companies disclaim output accuracy in paragraph ten of their terms (see [`LEGAL.md`](LEGAL.md)).
+you should ____not trust____ ai detectors, period.
+
+- [x] admit detectors throw false positives on offline, esl, and neurodivergent writers.
+- [x] admit ai text written in your voice sails straight past them anyway.
+- [ ] stop treating a probability bar like criminal evidence.
+
 >[!NOTE]
-> i wrote this with my own hands i guess. no refinements here. (yea apparently ai likes to put bad words in every single part just for fun even though i said it to swear bc i was too "safe", and therefore making it all about swearing.)
-> (yes, i use informal naming, do you have a problem?)
+> i wrote the core of this with my own hands, no corporate polish. (and yes, models try to inject swearing into every sentence when you tell them not to sound sanitized, which makes it look comical. informal naming stays too, deal with it.)
 
 # note
 
-just to add, just because i use markdown, does _not_ mean i use ai. there are plenty of people who love using markdown due to `simplicity`, some because the language is _easy_ to learn, or you can just learn this for a few days and suddenly you add this kind of feel that you cannot go back
+using markdown does _not_ mean someone used ai.
+plenty of people just like markdown because it is fast, clean, and takes two days to learn before regular word processors feel bloated.
+and ironically, clean formatting, grammar tools, and consistent punctuation lower perplexity, so probability models flag organized humans for the exact same reason open source repos auto-ban real translators in [`AI.md`](AI.md).
 
 # i've been thinking..
 
-if the ai is doing all the grunt work for the student, just for the student to get "dumb," has the "schooling model" failed?
-well, i would argue that, yes. it has. because the schooling model was meant to make soldiers at the time, now factory workers .
+if ai is doing all the grunt work and students are getting "dumb," has the schooling model failed?
+yes. it was built to mass produce obedient soldiers first and factory workers second.
+so if school mostly grades whether you turned in five compliant paragraphs on a prompt nobody cares about, students using autocomplete to pass a compliance check are just speedrunning the exact factory you built.
 
->[!NOTE]
-> this is the prussian education model, then adapted to the us & later industrial revolution.
+>[!TIP]
+> look up the prussian education model if you ever wondered why classrooms run on bells, rows, and obedience worksheets.
 
 # ai detector example
 
 <p align="center">
   <img width="769" height="1150" alt="gptzero screenshot" src="https://github.com/user-attachments/assets/5aa76c6e-4a94-4c36-b14f-15ecef0fdb16"/>
   <br />
-  <sub> this "correctly" identifies that it is a human, yet there are ways that this could have been tampered with. not saying that this has been tampered with, though. </sub>
+  <sub> this "correctly" identifies that it is a human (and when a rewrite of <a href="HUMANITY.md">HUMANITY.md</a> in my voice ran through gptzero 5.0b, it scored 98% human), yet screenshots are trivial to fake and detectors still prove nothing. </sub>
 </p>
