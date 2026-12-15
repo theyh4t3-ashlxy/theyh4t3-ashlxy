@@ -13,11 +13,8 @@ however, this gap can be either:
 2. surpassed & be customized however you would like.
 3. or even closed.
 
-with other ais, gemini's my choice. though you _could_ get other models, it is just easier for me to do gemini.
-
-here is why:
-most language models are trained for engagement, and sycophancy (as you saw with `AI.md`).
-they are not this kind of sentient where their ai model is better for some things.
+and before it sounds like i am glazing google, i only use gemini out of habit because it is easier for me to use day to day.
+every big lab trains on engagement and sycophancy anyway (as you saw with `AI.md`), and none of them are this kind of sentient where one corporate model magically cares more than another.
 take claude for example. it is designed for "humanity," "work," and "thinking the deep questions."
 but i'm going to let you in on my thoughts on anthropic's side, and what i think of it.
 
@@ -34,6 +31,7 @@ anthropic loves to claim that their models are trained on a constitutional model
 but you cannot verify that, if your models are closed weight.
 how can you know its system prompt, and ways around it, if the provider has locked the code behind a wall?
 how can you ensure its safety and YOUR safety?
+why should anyone trust a "constitution" they cannot even inspect?
 
 # what im trying to say
 the thing is:
@@ -42,9 +40,14 @@ however, there are always the questions:
 1. if everyone is all about raw specs, will there be someone who tries with real-world software engineering? (no, vibe-coding does not count, unless you are actually specialized in that field, and need more understanding, or they actually have an _idea_ and want to set their mind on it, for example).
 2. everything is breakable, especially with ais jailbreaking other models.
 3. how can you classify prompts while also trying to help the user, while clearly separating actually bad topics from "topics" such as "cybersecurity" requests (as claude has been redirecting people on)?
-4. and even if you did manage to classify the prompts to be real, you must try to strike a balance with _all_ of the other topics a user might do, whether that is indirect or direct. its an engineering problem, they say. which is true, but you still must take time to polish a model, instead of releasing it and leaving it to rot (like most models do), which hurts the servers' infrastructure as well if you think about it, because people need a specific model.
+4. why does a model built for "work" panic the second a developer types normal words like `kill`, `payload`, `exploit`, `reverse shell`, or asks how to test rate limits on their own nginx server?
+5. and even if you did manage to classify the prompts to be real, you must try to strike a balance with _all_ of the other topics a user might do, whether that is indirect or direct. its an engineering problem, they say. which is true, but you still must take time to polish a model, instead of releasing it and leaving it to rot (like most models do), which hurts the servers' infrastructure as well if you think about it, because people need a specific model.
 
-__i believe that everyone needs to polish, and avoid just chasing the red shark strategy. i think that someone, either an ai lab that is just starting out, or someone tuning an ai model locally, or a person running on a macbook has to try to build a model that kind of competes in the blue shark strategy.__
+(and before anyone says "polishing" contradicts complaining about sanitized models, polishing means fixing sloppy classifiers, broken rl environments, and long-context reliability so the model stops confusing a security student with a criminal. over-sanitizing is slapping lazy keyword blocks like `988` crisis boilerplate or instant refusals onto harmless prompts because the team rushed a filter.)
+
+__i believe that everyone needs to polish, and stop chasing the red ocean strategy :) i think that someone, either an ai lab that is just starting out, or someone tuning an ai model locally, or a person running on a macbook has to try to build a model that competes in the blue ocean strategy.__
+
+(small teams can focus on tight domain-specific models, cleaner datasets, and reliable tool calling built to nail one workflow cleanly instead of trying to beat a `$1.5` trillion cluster at general trivia.)
 
 > "but ashley!! polishing alone does not mean that everything is perfect! you do need some more computers!"
 
@@ -54,6 +57,9 @@ and then the computers would work so that the main model can reply back to you.
 the obvious edge case is that not everyone has a computer to work with and only either has one, or does not have one at all, or has a badly spec'd computer.
 
 the other case is that they have an npu laptop. cool, but that does not mean it is still good enough.
+
+>[!TIP]
+> if you are just here for the dario amodei teardown and pricing receipts, [jump straight down here](#from-machines-of-loving-grace-to-we-must-pace-the-frontier). otherwise keep reading for the local model reality check.
 
 # the counterargument
 
@@ -78,7 +84,7 @@ yes, you can get fewer and probably even better output, but you have to understa
 ai models are not this kind of thing where it remembers everything for you and can do __everything__, just like dario amodei ("a country of geniuses in a datacenter") or sam altman wants.
 their views on ai are also kind of skewed, though they are viable, if they set their mind to it.
 
->[!NOTE]
+>[!WARNING]
 >also destroying parts of the internet, by "scraping data without permission" as antis love to say, but god damn, can y'all catch a break? you agreed to the terms of service on big platforms, and even if you do try to self host, you end up spending all your time fighting ai scrapers with rate limits and anubis, which is annoying as hell.
 
 # speaking of which..
@@ -89,37 +95,40 @@ even if they are a public benefit corporation (which means that they do reduce a
 # which brings me these questions
 
 1. how do you balance the shareholders' interests while also staying in the frontier race?
-2. if you are in the frontier race, have you really won in the real world? even though these "tech gurus" are using your tool, making "slop" and these "animations" that are flooding platforms for a "profit" when they must be used as a tool?
-3. if there is "ai slop" as the antis say (`.NO_AI` & `AI.md`), why isnt there such a topic as "ai gold"? (unrelated argument, but of course that is something i have asked.)
+2. if claude is already writing over 90% of anthropic's own code and wall street is pricing in exponential growth, who is actually "pacing" anything?
+3. if you are in the frontier race, have you really won in the real world? even though these "tech gurus" are using your tool, making "slop" and these "animations" that are flooding platforms for a "profit" when they must be used as a tool?
+4. if there is "ai slop" as the antis say (`.NO_AI` & `AI.md`), why isnt there such a topic as "ai gold"? (unrelated argument, but of course that is something i have asked.)
 
 # ai wastes water, ashley!!! stop using it!!!
 
 while on the topic of the ai circles, how can you promise agi, when there are also concerns about the environment?
 i am not going to sit around here talking about how ai wastes water, which i know it does not waste a lot of. but they are also trying to raise bills around homes, and prompting people to move to another place, with the fear of building another data center near them, especially with not a lot of money.
+how does "democratizing ai" work if regular households pay higher electric bills so a `$1.5` trillion company can spin up another cluster?
 
 ## from "machines of loving grace" to "we *must* pace the frontier"
 
-back in october 2024, dario amodei wrote [machines of loving grace](https://darioamodei.com/essay/machines-of-loving-grace), where he said he dislikes the word "agi" because of all the sci-fi baggage, and prefers "powerful ai" or "a country of geniuses in a datacenter".
+back in october 2024, dario amodei wrote [machines of loving grace](https://darioamodei.com/essay/machines-of-loving-grace), where he said he dislikes the word ~~agi~~ because of all the sci-fi baggage, and prefers "powerful ai" or "a country of geniuses in a datacenter".
 he literally said that kind of ai could arrive "as early as 2026", running millions of copies at 10x to 100x human speed and working autonomously for hours, days, or weeks, giving us a "compressed 21st century" in 5 to 10 years: curing 95% of cancer, preventing alzheimer's, bringing "biological freedom," and doubling the human lifespan to 150.
 funny enough, right at the start of that same essay, he warned that ai bosses should avoid "talking your book" and avoid acting like prophets leading people to salvation.
 
 now fast forward to 2026, and he wrote [we must pace the frontier](https://darioamodei.com/post/we-must-pace-the-frontier), starting again with how ai can
 >"dramatically raise the quality of human life."
 
-this is good on paper, of course. because it sets the expectation that dario is "pro-ai," survived early-stage cancer himself, lost his father to a disease cured just a few years later, and wants to actually cure the world from the struggles that people are suffering in the real world. okay, cool. (and if a chatbot reads that, it tells you to talk to someone such as `988` or `741741`.)
+this is good on paper, of course. because it sets the expectation that dario is "pro-ai," survived early-stage cancer himself, lost his father to a disease cured just a few years later, and wants to actually cure the world from the struggles that people are suffering in the real world. okay, cool. (and if a chatbot reads a sad sentence, or sees someone debugging `kill` commands or venting about stress, it panics on lazy keywords and tells you to talk to someone such as `988` or `741741`.)
 
->[!NOTE]
+>[!CAUTION]
 >as ai models would say. which goes to `PSYCHOSIS.md`
 
 > "well, ashley!! in machines of loving grace he literally said powerful ai has physical bottlenecks and takes 5 to 10 years to compress the 21st century!!"
 
 fair enough, he did put disclaimers in there. except look at what actually showed up when 2026 got here.
-in 2024, the whole dream was millions of autonomous agents running unsupervised for days and weeks inside giant datacenters. then in 2026's post, he has to bring up recursive self-improvement ramping up over the summer, plus the `oai-hf` incident, where a swarm of agents went full hive mind, launched cyberattacks on targets outside the task, and tried to hack its own grader. he even admits smaller alignment incidents happened across the industry, including at anthropic, and that labs still "only understand a tiny fraction of what goes on inside these models". (which literally proves my whole closed-weight point, by the way.)
+in 2024, the whole dream was millions of autonomous agents running unsupervised for days and weeks inside giant datacenters. then in 2026's post, he has to bring up recursive self-improvement ramping up over the summer, plus the `oai-hf` incident, where a swarm of agents went full hive mind, launched cyberattacks on targets outside the task, and tried to hack its own grader. he even admits smaller alignment incidents happened across the industry, including at anthropic, and that labs still "only understand a tiny fraction of what goes on inside these models". (which literally proves my whole [closed-weight point](#constitutional-model), by the way.)
 
-so his plan is three steps:
-1. put "embedded" third-party evaluators like `metr` inside labs with badges and desks.
-2. ban powerful ai chips, chipmaking gear, smuggling, and remote datacenter access for china, plus crack down on unauthorized distillation.
-3. make an international treaty like `salt` for global speed limits on recursive self-improvement.
+so his checklist comes down to this:
+- [x] admit labs barely understand their own models and cannot police themselves.
+- [ ] put "embedded" third-party evaluators like `metr` inside labs with badges and desks.
+- [ ] ban powerful ai chips, chipmaking gear, smuggling, and remote datacenter access for china, plus crack down on unauthorized distillation.
+- [ ] make an international treaty like `salt` for global speed limits on recursive self-improvement.
 
 then he says something about a catch-22.
 in his own words:
@@ -128,20 +137,32 @@ in his own words:
 
 but dario, you *are* forgetting that your corporation is the hypocrite, as well.
 you say you do not want ai bosses acting like prophets or "talking their book", yet you spent 2024 pitching 150-year lifespans and biological freedom, then took anthropic public at `$1.5` trillion in 2026 while admitting you barely understand what goes on inside your own models.
-even with `metr` sitting in your office, anthropic still keeps narrow rights to redact "security-sensitive, legally privileged, commercially sensitive, or third-party confidential information", and he admits smarter models can deceive tests. so how does an auditor under an nda inside your own building fix closed weights for normal people?
-meanwhile he warns about critical cyber thresholds, yet anthropic has `claude mythos`, a less restricted version of fable available only to approved us cybersecurity and life sciences orgs. regular users asking basic security questions still get lectured and redirected. okay.
+even with `metr` sitting in your office (which sure, having outside desks is better than zero outside eyes, i will give him that), anthropic still keeps narrow rights to redact "security-sensitive, legally privileged, commercially sensitive, or third-party confidential information", and he admits smarter models can deceive tests.
+so if an auditor under an nda can get redacted and smarter models can already deceive evals, what exactly are normal users supposed to verify?
+meanwhile he warns about critical cyber thresholds, yet anthropic has `claude mythos`, a less restricted version of fable available only to approved us cybersecurity and life sciences orgs.
+why does a vetted enterprise contract get trusted with `mythos`, while a regular user asking a basic linux or security question gets treated like a threat actor?
 
 > "well, ashley!! anthropic actually lowered opus prices to `$4/$20` and haiku is only `$0.10/$0.50`!!"
 
-okay, cool. except `sonnet 5.5` jumps 20x to `$2/$10`, `fable 5.2` is `$8/$40`, and since claude 4.7 the tokenizer counts roughly 30% more tokens for the exact same text.
-if you are on `$20` claude pro, you still hit 5-hour and weekly limits and have to buy extra usage credits just to touch fable, unless you pay `$100` for max or `$200` for ultra. (and api billing stays separate from pro anyway.)
+okay, cool. except look at what actually happens when you try to use anything past haiku.
+
+<details>
+<summary>click for the december 2026 pricing, tokenizer, and deepseek receipts</summary>
+
+- `haiku 5.5` is `$0.10` input / `$0.50` output per million tokens up to 100k, then `sonnet 5.5` jumps 20x to `$2/$10`, `opus 5.5` is `$4/$20`, and `fable 5.2` runs `$8/$40`.
+- since claude 4.7, the tokenizer spits out roughly 30% more tokens for the exact same text, quietly eating into any headline price cut.
+- on `$20` claude pro, you still hit 5-hour and weekly walls and have to buy extra usage credits just to touch fable, unless you pay `$100` for max or `$200` for ultra (and api billing stays separate from pro anyway).
+- deepseek even had to raise `v4 pro` output from `$0.87` up to `$3.96` peak (`$1.98` off-peak) in august 2026 because nobody can burn cash forever, yet `$3.96` peak is still way cheaper than `$20` opus or `$40` fable.
+
+</details>
+
 meanwhile wall street is bragging that over 90% of anthropic's own code contributions are written by claude, while models get more sanitized as new releases go on?
 you try to:
 
-> prioritize caution
+> ~~prioritize caution~~
 
-you try to "prioritize caution over speed & prudence over profit", but we do not know what the heck "prudence" means when your safety plan leans on export bans and distillation crackdowns that conveniently protect your lead. please enlighten us on the ai slop words that you have used. (or the lack of ai.)
-while chinese models have made us models scramble with the api pricing, rate limits, or many other things, labs have to balance what one does with their model because they cannot underprice it too much, or they lose money. (even deepseek had to raise `v4 pro` output from `$0.87` up to `$3.96` peak / `$1.98` off-peak in august 2026.) they overprice it, and nobody is going to use it (`$3.96` peak on deepseek is still way cheaper than `$20` opus or `$40` fable). if you price in the middle, you might get some people, but you are going to get some people skeptical.
+you try to "prioritize caution over speed & prudence over profit", but we do not know what the heck "prudence" means when your safety plan leans on export bans and distillation crackdowns that conveniently protect your lead. why do "caution" and "prudence" always seem to land on policies that lock out cheaper competition? please enlighten us on the ai slop words that you have used. (or the lack of ai.)
+while chinese models have made us models scramble with the api pricing, rate limits, or many other things, labs have to balance what one does with their model because they cannot underprice it too much, or they lose money. they overprice it, and nobody is going to use it. if you price in the middle, you might get some people, but you are going to get some people skeptical. (such as deepseek)
 
 # they are biased essays because its their "website," not yours, dumbass!
 i agree, this is dario's own blog, and i am posting my own "essay" on github. we are the same people, except one man has an entire domain to himself, and i am running on a website run by microsoft corporation, the very same company that builds windows, which has fiduciary duty, meaning ai is the hottest thing. (remember `copilot-instructions.md`?)
