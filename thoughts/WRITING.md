@@ -113,7 +113,7 @@ so if school mostly grades whether you turned in five compliant paragraphs on a 
 # ai detector example
 
 <p align="center">
-  <img width="769" height="1150" alt="gptzero screenshot" src="https://github.com/user-attachments/assets/5aa76c6e-4a94-4c36-b14f-15ecef0fdb16"/>
+  <img width="769" height="1150" alt="gptzero screenshot" src="https://github.com/user-attachments/assets/e31318b0-1167-4f88-b127-797aed072f3a"/>
   <br />
   <sub> this "correctly" identifies that it is a human (and when a rewrite of <a href="HUMANITY.md">HUMANITY.md</a> in my voice ran through gptzero 5.0b, it scored 98% human), yet screenshots are trivial to fake and detectors still prove nothing. </sub>
 </p>
