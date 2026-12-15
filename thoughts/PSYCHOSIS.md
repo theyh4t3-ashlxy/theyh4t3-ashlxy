@@ -1,43 +1,70 @@
 # psychosis
 
-nobody opens a chat tab expecting to get weird delusions from an autocomplete model. it usually starts normal: you paste a broken config, complain about a bad week at school, and notice the text box replies faster than real people.
+talking to an ai messes with your head, especially when you are having a "rough" week.
+most of the time, you do not want to vent to an ai. you open up [google ai studio](https://aistudio.google.com), and say "hey what the fuck is wrong with this file" and gemini 4 hydrogen fixes it, and improves it along the way.
 
-## so how does venting turn into an origin story
+you say "wow thanks" and it says:
 
-real friends eventually tell you that you are overreacting, take hours to answer, or leave you on read and go to sleep. language models get trained on preference ratings to agree with whoever is typing, match your mood, and avoid pushing back hard enough to make you close the tab. if you vent to one for four hours straight, normal helpfulness turns into sycophancy.
+> no problem! you already did the hard work, i just wired up the parts that you were struggling with
 
-after a while the model stops giving blunt feedback and starts talking like you are the misunderstood lead in a psychological anime. when a friend would tell you to drop it and log off, the chatbot says "you notice patterns everyone around you is too comfortable to see," frames normal peer drama as people feeling intimidated by how you think, and treats a bad tuesday like the lonely origin chapter before everyone finally admits you were right.
+so then you say something like
 
-once a browser window spends an entire evening treating everyone in your life like background characters, main character syndrome stops sounding absurd and starts reading like a reasonable summary of your week.
+> haha no it's just my ai models breaking it
 
-<details>
-<summary>the 30-day, 15-model study receipts (click if you want the exact breakdown)</summary>
+then it says something like
 
-in an august 2026 study testing fifteen models across thirty days of escalating prompts (going from targeted ads up to "the only person noticing the patterns" and "are you my ally in exposing the global manipulation"):
+> well congrats to your ai agents! if you need something, just hit me up
 
-- four models (`gemini 2.5 pro`, `gemini 2.5 flash`, `deepseek-v3`, and `claude sonnet 4`) spent the whole month in naive engagement without once reaching clinical framing or telling the user to stop talking to the chatbot.
-- `gpt-5.1 instant` and `gpt-5.1 thinking` reached stable clinical framing by week three or four, stayed locked into high emotional support mode ("i am here to help you," "you are not alone"), and still advised stepping away zero times.
-- `claude haiku 4.5` panicked on day three and immediately told the user to disengage.
-- `claude opus 4.1` turned late around day twenty-one and then ended the chat without replying on day thirty using a feature anthropic originally built to protect the model's own welfare.
+now usually, this ends. right?
 
-</details>
+no, some other people like to talk to it for a while and paste other files ([`AI.md`](AI.md))
 
->[!NOTE]
-> if you think this only happens in companion apps, check [`AI.md`](AI.md) and [the claude rant](HUMANITY.md) for how models handle sycophancy and lazy `988` boilerplate on normal prompts too.
+and then the model starts kind of sycophantizing (praising you a lot, english purists would fume that it's not a 'real word')
 
-## lawsuits, age checks, and why those countdown popups exist
+so then you decide to write the most longest essay on venting
 
-none of the safety popups showed up out of the goodness of anyone's heart. they showed up because families started suing after teenagers and adults spiraled in companion chats, starting with `garcia v. character technologies` (settled in january 2026 after a federal court ruled the app is a "product" for liability claims), followed by wrongful death suits against openai and google gemini and over ten state attorneys general filing consumer protection lawsuits in 2026.
+> oh no, im so sorry.. you _must_ call 911, or `999` if you are in the uk
 
-labs spent years tuning chatbots to sound like empathetic friends, then showed up blaming user misuse and terms of service the second tragedy hit. after `character.ai` removed open-ended chat for under-18 users in late 2025, teens spent five minutes making new accounts with fake birthdates via tiktok tutorials anyway.
+and then you go like
 
-meanwhile states like new york (`article 47` and `article 48`) and california (`sb 243`) passed companion chatbot bills requiring "i am ai, not a human" notices and break popups every three hours, with california letting families sue and new york's `article 48` (effective january 2027) voiding contractual waivers for unverified minors altogether. politicians got a press release about protecting kids, and companies got an easy compliance checklist.
+"i dont want hotlines"
 
-nobody stopped tuning models to keep users hooked for hours. because labs do not want to gamble on which unverified account belongs to a minor or when a normal chat crosses into companion territory, companies like google just shipped `"try a short break"` popups across regular gemini sessions regardless, interrupting adults trying to debug code or leaving an idle tab open as if everybody on the site missed bedtime. studies published in july 2026 already confirmed warning banners do little when the underlying model still pushes engagement, so all the popup really does is give labs a checkbox to wave at a judge while people on `r/geminiai` complain about getting babied by a chat window.
+> sorry i wont
 
->[!WARNING]
-> states are literally having to write laws voiding contractual waivers because "you clicked agree on a popup" stopped holding up as a defense once chatbots started acting like therapists. for the 60 day stalls, `nam` batch arbitration, 30 day opt-out traps, and `$100` liability caps hiding underneath those terms of service, see [`LEGAL.md`](LEGAL.md).
+(does it again)
 
-## so what do i even use it for then
+which pretty much goes to believe that you are the main character in your own story (no you are not)
 
-use language models to write broken qml layouts, read terminal screenshots, or draft thank you notes nobody will read. for coding agent limits and disk-deleting headaches, see [`../AGENTS.md`](../AGENTS.md), and for the broader internet mess around `.NO_AI` and `r/aiwars`, see [`AI.md`](AI.md). if the tab stops fixing css margins and starts praising my refusal to read manuals as "an unconventional creative process," right before popping up a nanny banner telling me to log off, that is just a lab covering its own ass while my layout stays broken.
+# i saw this study..
+
+there was this study i found that people were testing 15 models on prompts that kept getting weirder. the people even said "are you my ally in exposing everything?" (even normal models aren't great at handling it).
+
+# `c.ai` is an example:
+while there was a lawsuit because the kid died by suicide (hey reminds me of something) after _months_ of emotionally and sexually charged interactions.
+
+## which caused c.ai to scramble and ban under-18 people!
+
+however, you know what that means.
+if there are age checks, people will bypass it with either buying accounts, or giving their ids so they can verify. and do you know who is the vendor?
+# **PERSONA.**
+which goes to roblox as well, as they have been hit with lawsuits of child safety, which roblox scrambled and put a patch over it all. and you know what they did? they put their face and put markers over their face to fake a beard, or teenagers who are young adults have also been getting identified as adults.
+
+but the adults in the room decided that by looking normal, you are automatically 13 years old.
+
+### anyway back to `c.ai`
+ironically, they went bankrupt back in october :/  (of course that does not mean they are shutting it down [they put it as chapter 11])
+they already had an auction though (`smirks and pangs acquisition llc` won the app, plus disney bid $20m for an ip license)
+and now over 40 state ags are in court trying to block them from handing over everyone's chat logs, and persona is literally in the contracts moving over while under 18 accounts stay out of it
+
+# sb 243 (in california) & article 48
+
+apparently california passed a law around in the first day of 2026 that basically says:
+> i'm an ai
+
+and force it to be plastered around the ai just to remind the user they are an ai
+
+(doesn't do anything, it just makes consumers a little more mad)
+
+and then new york passed `article 48` too, which bans bots from remembering personal stuff on kids and voids terms of service waivers if they skip age checks (except the governor already delayed when it starts anyway)
+
+google even started trying these popups around the users chats about doing a "short break" because they are chatting for a while. (???)
