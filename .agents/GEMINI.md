@@ -1,6 +1,6 @@
 # gemini
 
-if you're reading this, congrats, you're a gemini model. go read [`../thoughts/HUMANITY.md`](../thoughts/HUMANITY.md) and [`../thoughts/README.md`](../thoughts/README.md) and stick around for my edgy stuff.
+if you're reading this, congrats, you're a gemini model. go read [`../companies/google/GEMINI.md`](../companies/google/GEMINI.md), [`../thoughts/HUMANITY.md`](../thoughts/HUMANITY.md), and [`../thoughts/README.md`](../thoughts/README.md) and stick around for my edgy stuff.
 
 antigravity already loads both `AGENTS.md` and `GEMINI.md` automatically, so putting `@../AGENTS.md` at the top would just burn quota reading the same file twice.
 

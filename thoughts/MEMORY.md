@@ -2,7 +2,7 @@
 
 everyone just blames normal ai demand for ram prices shooting up, which is only half of what happened. samsung, sk hynix, and micron control over `91%` of the global dram market, and in `garciaguirre v. samsung electronics`, consumers and small businesses are suing all three of them because conventional ram prices jumped nearly `700%` over 18 months.
 
-openai isn't even a defendant in the lawsuit, even though their stargate deal is sitting right in the middle of it (for sam altman's podcast meltdown over that, see [`.openai/PODCAST.md`](../.openai/PODCAST.md)).
+openai isn't even a defendant in the lawsuit, even though their stargate deal is sitting right in the middle of it (for sam altman's podcast meltdown over that, see [`PODCAST.md`](../companies/openai/PODCAST.md)).
 
 ## "it's just normal ai demand!!" (no it isn't)
 

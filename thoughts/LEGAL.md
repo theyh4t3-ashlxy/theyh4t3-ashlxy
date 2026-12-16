@@ -33,13 +33,13 @@ so you "own" the output in the sense that you can paste it into your homework, r
 
 ## "if we suspect" (and why rogue agents are your fault)
 
-anthropic loves lecturing everyone about safety, ethics, and `claude's constitution` ([`HUMANITY.md`](HUMANITY.md)), except go read their actual `consumer terms`:
+anthropic loves lecturing everyone about safety, ethics, and `claude's constitution` ([`CONSTITUTION.md`](../companies/anthropic/CONSTITUTION.md)), except go read their actual `consumer terms`:
 
 - `section 4` covers `"actions"` (software manipulation, data processing, system interactions) and warns they `"may not be error free or operate as you intended,"` making all use `"solely at your own risk"` while capping liability at `6 months` / `$100` under `section 11` and making *you* indemnify anthropic.
 - `section 3` bans any conduct anthropic reasonably believes exposes them to `"reputational harms"` (super vague excuse to ban anybody), and lets them suspend or kill your account without notice or refund and report stuff to law enforcement.
 - and look at `sections 4 and 5` on training opt-outs: **even if you opt out of model training in settings**, anthropic explicitly says they *still* use your materials for training when **(1)** you click thumbs up/down (`feedback`, which stores the whole conversation for up to `5` years!), **or (2)** your chat gets `"flagged for safety review"`! meaning one dumb keyword classifier panicking over a normal terminal command literally turns your privacy opt-out back off.
 
-so labs sell autonomous coding agents, write contracts pushing the damage onto *you* (while dario writes in [`DARIO.md`](DARIO.md) that labs `"should be responsible for harms they cause"` and can't hide behind compliance!), and the moment anthropic forgets `.npmignore` and leaks `59.8 mb` of `cli.js.map` in `v2.1.88` ([`../.claude/CLAUDE.md`](../.claude/CLAUDE.md)), suddenly they sprint for dmca takedowns. rules for you, federal copyright law for them.
+so labs sell autonomous coding agents, write contracts pushing the damage onto *you* (while dario writes in [`DARIO.md`](../companies/anthropic/DARIO.md) that labs `"should be responsible for harms they cause"` and can't hide behind compliance!), and the moment anthropic forgets `.npmignore` and leaks `59.8 mb` of `cli.js.map` in `v2.1.88` ([`../.claude/CLAUDE.md`](../.claude/CLAUDE.md)), suddenly they sprint for dmca takedowns. rules for you, federal copyright law for them.
 
 ## "just dont click agree!! nobody forced you!!"
 

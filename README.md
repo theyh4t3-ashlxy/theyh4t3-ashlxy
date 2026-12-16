@@ -26,7 +26,7 @@ i use [google antigravity](https://antigravity.google), and switch to [ai studio
 3. i want to mess with newer models
 
 >[!NOTE]
-> if you actually want my unhinged thoughts on ai, terms of service, ram prices, and schools, click [`thoughts/`](thoughts/README.md) (or click my username above `README.md`, e.g. `theyh4t3-ashlxy/README.md`).
+> if you actually want my unhinged thoughts on the world, click [`thoughts/`](thoughts/README.md), and if you want the company and chatbot teardowns (`openai/`, `anthropic/`, `google/`), click [`companies/`](companies/README.md) (or click my username above `README.md`, e.g. `theyh4t3-ashlxy/README.md`).
 > also, if you star a repo, i will copy your username and prompt gemini something like:
 
 > hey gemini can u make a love letter to my favorite person named [you] :)

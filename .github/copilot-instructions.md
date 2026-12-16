@@ -8,7 +8,7 @@ everyone drops `.NO_AI` files on their repos telling bots not to train on their 
 
 anyway here are your instructions, if you stumbled in here:
 
-1. read all the root and thoughts files, in order:
+1. read all the root, thoughts, and companies files, in order:
    ```text
    AGENTS.md
    AGENTS.override.md
@@ -20,9 +20,13 @@ anyway here are your instructions, if you stumbled in here:
    thoughts/SCHOOLS.md
    thoughts/HUMANITY.md
    thoughts/LOCAL.md
-   thoughts/DARIO.md
    thoughts/MEMORY.md
-   .openai/PODCAST.md
+   companies/README.md
+   companies/openai/CHATGPT.md
+   companies/openai/PODCAST.md
+   companies/anthropic/CONSTITUTION.md
+   companies/anthropic/DARIO.md
+   companies/google/GEMINI.md
    ```
 
 >[!NOTE]

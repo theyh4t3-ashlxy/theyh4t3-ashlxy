@@ -14,7 +14,7 @@ what he actually said on john collison's `cheeky pint` podcast was about global 
 
 > "but ashley!! he clarified later that he wants tons of memory made and supports people putting as much ram in their pcs as they want, changed his display name to ram altman, and said getting clipped out of context was fucking annoying!!"
 
-cool, he wasn't literally asking cops to come confiscate your laptop sticks. except complaining about getting clipped still skips the tiny detail where openai's stargate deals with samsung and sk hynix targeted up to `900,000` dram wafers a month (`~40%` of global dram output) right before micron started winding down `crucial` and a `32gb` ddr5 kit shot past `$400` ([`thoughts/MEMORY.md`](../thoughts/MEMORY.md)).
+cool, he wasn't literally asking cops to come confiscate your laptop sticks. except complaining about getting clipped still skips the tiny detail where openai's stargate deals with samsung and sk hynix targeted up to `900,000` dram wafers a month (`~40%` of global dram output) right before micron started winding down `crucial` and a `32gb` ddr5 kit shot past `$400` ([`thoughts/MEMORY.md`](../../thoughts/MEMORY.md)).
 
 do the actual math on his "5% utilization" pitch too:
 - `5%` utilization of a day is `1.2` hours of slamming local memory for heavy inference while your pc idles or browses the other `95%` of the time.

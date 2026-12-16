@@ -13,7 +13,7 @@ and honestly, even among the people who *do* drop four grand on hardware like th
 > "well people use local models for coding when their api limits run out!!"
 
 yeah, and they hallucinate. __a lot__.
-just bumping up parameter count does __not__ magically cure hallucinations either. maybe you get cleaner syntax and slightly smarter guesses, right until the context window fills up and starts dropping half your file on the floor. models still aren't something that remembers your whole codebase and does __everything__ on its own, no matter how hard dario amodei or sam altman sell that dream ([`DARIO.md`](DARIO.md)).
+just bumping up parameter count does __not__ magically cure hallucinations either. maybe you get cleaner syntax and slightly smarter guesses, right until the context window fills up and starts dropping half your file on the floor. models still aren't something that remembers your whole codebase and does __everything__ on its own, no matter how hard dario amodei or sam altman sell that dream ([`DARIO.md`](../companies/anthropic/DARIO.md)).
 
 >[!WARNING]
 > and for everyone screaming about "scraping data without permission," god damn, can y'all take a breath for five seconds? you clicked agree on the big platforms' terms of service ([`LEGAL.md`](LEGAL.md)), and even if you ditch big sites to self host your own stuff from home, you end up spending your whole weekend fighting ai scrapers with rate limits and `anubis`, which is annoying as hell.
