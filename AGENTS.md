@@ -11,7 +11,7 @@ right after that, the agent deletes a working function or invents a fake package
 repeat that for two months and you get a `400`-line file arguing with itself. line 4 tells the model to keep diffs tiny and move fast, while line 380 forces it to write a novel-length plan and inspect every folder before editing one character.
 
 >[!NOTE]
-> there is actual benchmark math on this too: an eth zurich study (*evaluating AGENTS.md*) found that ai-generated context files actually *dropped* task pass rates by roughly `3%` (and even human-written ones barely nudged `~4%`) while spiking inference costs by **over `20%`** and bloating tool calls **`1.6x` to `2.5x`** (source: trust me girl please)
+> people even benchmarked this and found that ai-generated context files actually *dropped* task pass rates by roughly `3%` (and human-written ones barely nudged `~4%`) while spiking inference costs by **over `20%`** and bloating tool calls **`1.6x` to `2.5x`** (source: trust me girl please)
 
 you are literally paying extra tokens so an ai can read paragraphs telling it not to waste tokens.
 which, you know what i realized? it turns into the "don't think of an elephant" thing, and then the ai immediately thinks of an elephant. it reads a 400-line file expecting real architecture rules, decides "this giant wall of text must be sacred truth!" (it is not), and well i dont know what else.

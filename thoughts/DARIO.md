@@ -17,7 +17,7 @@ i'm not sitting here defending data centers over water, which isn't even the big
 two years ago, dario amodei wrote [machines of loving grace](https://darioamodei.com/essay/machines-of-loving-grace), saying he hates the word ~~agi~~ because of the sci-fi baggage and prefers "powerful ai" or "a country of geniuses in a datacenter." he wrote it could arrive `"as early as 2026"`, running at `10x` to `100x` human speed for days or weeks, compressing the 21st century into 5 to 10 years, preventing alzheimer's, cutting cancer mortality hard, bringing "biological freedom," and maybe doubling human lifespan to 150.
 funny enough, right near the top of that essay he warned ai bosses not to `"talk your book"` or act like prophets leading people to salvation.
 
-then he drops [we must pace the frontier](https://darioamodei.com/post/we-must-pace-the-frontier), opening once again with how ai can `"dramatically raise the quality of human life"` (he survived early cancer and lost his father to a disease cured years later, so the medical pitch is personal, fine).
+then he drops [we must pace the frontier](https://darioamodei.com/post/we-must-pace-the-frontier), opening once again with how ai can `"dramatically raise the quality of human life"` (cancer backstory and all).
 
 > "well ashley!! in machines of loving grace he literally warned about physical bottlenecks and said 5 to 10 years!!"
 
@@ -32,7 +32,7 @@ so his plan in part 1 comes down to:
 
 then two months later he drops [part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2).
 
-to be fair, anthropic actually took some real voluntary steps there instead of just writing words: they delayed pretraining of their next model by at least six weeks, moved over `100` technical staff onto safety and security, fixed `18,000+` internal security issues, endorsed the `MATCH`, `AI OVERWATCH`, and `Chip Security` acts, and adopted a `14-day` waiting period after training a frontier model (though footnote 7 still lets them deploy internally right away for safety/alignment/security work and footnote 8 doesn't pause smaller r&d) while proposing a `60-to-90 day` statutory waiting period for everyone.
+anthropic did actually take some voluntary steps there instead of only blogging: they delayed pretraining of their next model by at least six weeks, moved over `100` technical staff onto safety and security, fixed `18,000+` internal security issues, endorsed the `MATCH`, `AI OVERWATCH`, and `Chip Security` acts, and adopted a `14-day` waiting period after training a frontier model (though footnote 7 still lets them deploy internally right away for safety/alignment/security work and footnote 8 doesn't pause smaller r&d) while proposing a `60-to-90 day` statutory waiting period for everyone.
 
 except read the timeline shift and the gatekeeping side by side:
 1. **the china lead shrank fast:** in `part 1`, export controls and distillation crackdowns could widen a `3-5 year` us lead. two months later in `part 2`, he writes that us frontier labs are `"rarely more than 6-12 months ahead of chinese models."`

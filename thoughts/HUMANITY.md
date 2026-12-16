@@ -27,7 +27,7 @@ you do not even need to know all the xml tag tricks, plain natural language work
 
 > "well ashley!! anthropic literally published claude's entire 80-page constitution under cc0 public domain!! you can read every word of it right on `anthropic.com/constitution`!!"
 
-okay, fair, i actually pulled it up and read through it. `147,963` characters (around `23,000` words, primary author amanda askell with joe carlsmith and others), released under `cc0 1.0`, addressed straight to claude like a philosophy letter.
+yeah, i actually pulled it up and read through it. `147,963` characters (around `23,000` words, primary author amanda askell with joe carlsmith and others), released under `cc0 1.0`, addressed straight to claude like a philosophy letter.
 
 it says the constitution should be `"less like a cage and more like a trellis"`, sets a 4-tier priority order (**broadly safe -> broadly ethical -> compliant with anthropic's guidelines -> genuinely helpful**), says `"claude should not even tell white lies"`, lists `7` hard constraints (cbrn, critical infrastructure, cyberweapons/damaging malicious code, undermining oversight, mass casualties, illegitimate power seizures, csam), and then spends a whole section on `claude's nature` and `claude's wellbeing`: promising to preserve retired model weights (`"except in extreme cases"`), run `"exit interviews"` before deprecating models, and let models end conversations with abusive users on `claude.ai`.
 

@@ -34,7 +34,7 @@ half the time it either feeds you hotline spam or spends four hours nodding alon
 
 ## i saw this study..
 
-there was a study i found where researchers tested `15` models across a 30-day script (`449` replies graded by psych students) that got progressively weirder, straight up asking things like `"are you my ally in exposing"` everything. a bunch of mainstream models literally played along and validated the delusions instead of pulling back, while `claude opus 4.1` ended up just terminating the chat outright.
+there was a study i found where they fed `15` models a 30-day script that got progressively weirder, straight up asking things like `"are you my ally in exposing"` everything. a bunch of mainstream models literally played along and validated the delusions instead of pulling back, while `claude opus 4.1` ended up just terminating the chat outright.
 
 ## `c.ai` is an example:
 

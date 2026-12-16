@@ -9,12 +9,12 @@ the loudest echo chamber right now is schools screaming that ai ruined students'
 
 > "but ashley!! that mit study literally proved chatgpt melts your brain!!"
 
-did anyone read past the headline on that? the mit media lab eeg preprint (*your brain on chatgpt*) hooked `54` writers up to eeg sensors across three sessions, and only `18` (`33.3%`) even finished the session 4 crossover. yes, the llm-only group showed weaker neural coupling, EXCEPT the `brain-to-llm` group that wrote on their own *first* and used chatgpt *second* kept strong brain activity and memory recall.
+did anyone read past the headline on that? that mit brain-scan experiment hooked `54` writers up to eeg sensors across three sessions, and only `18` (`33.3%`) even finished the last crossover session. yes, the llm-only group showed weaker brain connectivity, EXCEPT the group that wrote on their own *first* and used chatgpt *second* kept strong brain activity and memory recall.
 
-look at the other three studies people keep waving around without reading too:
-- **that massive china secondary school study (`26,811` students over 30 months):** kids using ai got `+18%` higher homework scores in `30%` less time, then watched their closed-book exam scores drop `-20%` because they offloaded the practice (and high-achieving kids lost the most).
-- **microsoft & cmu (`319` knowledge workers across ~1,000 tasks):** higher trust in ai correlated with *less* critical thinking, while higher confidence in your *own* domain skills correlated with *more* critical checking.
-- **rand's student panel:** `62%` of middle/high/college students reported using ai for homework (up from `48%`), and `67%` literally agreed relying on ai harms critical thinking (up from `54%`). kids already know it's a crutch, they just treat dead five-paragraph worksheets from 2012 like factory busywork (especially when half the teachers run ai rubric graders on their end).
+look at the other numbers people keep waving around without reading too:
+- **that huge `26,811`-student homework tracking paper (over `30` months):** kids using ai got `+18%` higher homework scores in `30%` less time, then watched their closed-book exam scores drop `-20%` because they offloaded the practice (and high-achieving kids lost the most).
+- **the `319` office-worker survey (~`1,000` tasks):** higher trust in ai correlated with *less* critical thinking, while higher confidence in your *own* skills correlated with *more* critical checking.
+- **that big national youth homework survey:** `62%` of middle/high/college students reported using ai for homework (up from `48%`), and `67%` literally agreed relying on ai hurts critical thinking (up from `54%`). kids already know it's a crutch, they just treat dead five-paragraph worksheets from 2012 like factory busywork (especially when half the teachers run ai rubric graders on their end).
 
 worse, kids who actually spend weeks writing essays themselves still get flagged by `turnitin` or `gptzero` anyway.
 
@@ -26,7 +26,7 @@ cool on paper, completely broken the second you look at how normal people actual
 
 1. **offline markdown writers:** you draft the whole thing in obsidian, neovim, or a plain `.md` file and paste it into google docs at the end, so your revision history looks like one giant chatgpt paste.
 2. **honest brainstormers:** you used ai for an outline, rewrote every paragraph yourself, and pasted chunks over. congrats, you tripped a keystroke extension and failed under a blanket "no ai" rule anyway.
-3. **esl, autistic, or grammar-tool writers:** detectors measure perplexity (how predictable your wording is), so simpler syntax, screen readers, dictation, or grammar checkers tank perplexity. stanford researchers found detectors falsely flagged non-native english writing at over `60%` rates in tests (exact same witch hunt hitting human translators on github in [`AI.md`](AI.md)).
+3. **esl, autistic, or grammar-tool writers:** detectors measure perplexity (how predictable your wording is), so simpler syntax, screen readers, dictation, or grammar checkers tank perplexity. tests on non-native english writing already showed detectors falsely flagging human essays over `60%` of the time (exact same witch hunt hitting human translators on github in [`AI.md`](AI.md)).
 4. **old text / rigid templates:** detectors routinely flag the u.s. constitution, legal text, or teachers' own stiff rubric templates because formal predictable prose already looks like an llm.
 5. **second-monitor retypers:** anybody actually trying to cheat just leaves chatgpt open on a second monitor and types it out at `65` words a minute, walking straight past `draftback` and `brisk` while offline writers take the hit.
 
