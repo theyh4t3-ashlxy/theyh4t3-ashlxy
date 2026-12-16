@@ -1,36 +1,36 @@
 # the ram price fixing lawsuit
 
-most people just blame ai for ram prices going up, which is only half true.
-right now samsung, sk hynix, and micron control over `90%` of the entire dram market, and consumers are suing all three of them in federal court because ddr5 prices went up nearly `700%`.
-openai isn't even a defendant in the lawsuit, even though their stargate deal is right in the middle of it (which goes back to [`PODCAST.md`](../.openai/PODCAST.md)).
+everyone just blames normal ai demand for ram prices shooting up, which is only half of what happened. samsung, sk hynix, and micron control over `91%` of the global dram market, and in `garciaguirre v. samsung electronics`, consumers and small businesses are suing all three of them because conventional ram prices jumped nearly `700%` over 18 months.
 
-## "it's just ai demand" (no it's not)
+openai isn't even a defendant in the lawsuit, even though their stargate deal is sitting right in the middle of it (for sam altman's podcast meltdown over that, see [`.openai/PODCAST.md`](../.openai/PODCAST.md)).
 
-if you ask the ram companies, they say prices went up because of "ai demand" and a normal shortage.
-i argue that this is bullshit, though.
-all three companies cut regular ram production right around the same time, and moved their factories over to ai server memory instead (which takes three to four times more silicon to make than normal ddr5). they also killed off ddr4 together, stopped giving normal contracts to buyers, and suddenly started vetting customers with the exact same rules.
+## "it's just normal ai demand!!" (no it isn't)
 
-then samsung and sk hynix made deals to give openai's stargate project around `40%` of the world's dram.
-right after that, micron killed off `crucial`, which was their consumer brand.
-this makes zero sense if you actually care about normal supply and demand. micron was the __only__ one of the three selling straight to consumers, and ddr5 prices were the highest they have ever been. instead of cashing in while prices were crazy, micron just quit selling to normal people right after the other two locked in openai.
+ask the ram companies and they'll swear prices spiked because of normal ai demand and a supply shortage.
+
+yeah, sure. all three cut conventional ram output around the same time to shift wafer capacity into high bandwidth memory (`hbm`, which eats way more silicon wafer area per gigabyte than normal ddr5), wound down ddr4 together, stopped doing normal buyer contracts, and started vetting customers with the exact same checklist questions.
+
+then samsung and sk hynix signed preliminary deals promising up to `900,000` dram wafers a month to openai's stargate project (roughly **`40%` of total global dram output** for one project), and right after that micron started winding down `crucial`, their consumer retail brand. think about how dumb that looks if it were pure free-market demand: micron was the __only__ one of the three still selling straight to normal retail consumers while ddr5 prices hit record highs, and instead of cashing in on retail buyers they walked away from consumer channels right as the other two locked in openai.
 
 >[!NOTE]
-> samsung and sk hynix also __literally__ pleaded guilty to fixing ram prices back in 2005. so acting like they would never coordinate to starve the market is a joke.
+> also, back in `2005` samsung pleaded guilty and paid a `$300` million criminal fine and hynix paid `$185` million for fixing dram prices. micron was in the exact same cartel investigation and only dodged criminal fines by flipping as the doj whistleblower. acting like these three would never coordinate to starve supply is comedy.
 
 ## "hawks flying in formation"
 
-the three companies tried to get the lawsuit thrown out by saying it was just a copy of an old 2018 ram lawsuit that got dismissed.
-their lawyers also tried to argue that in a small market, companies naturally watch each other "like hawks."
-the judge threw out their excuse completely. for the 2018 argument, she basically wrote one line saying "no it's not." and for the hawk excuse, she wrote that they looked more like "hawks flying in formation".. which hawks do _not_ do.
+when the three tried getting `garciaguirre` dismissed, their lawyers claimed it was just a rerun of an old `2018` dram lawsuit that got tossed, and argued that in a tight market companies naturally watch each other "like hawks."
 
-## so does this mean ram gets cheap again?
+the federal judge denied their joint motion to dismiss completely. for the `2018` argument she basically wrote "no it's not," and on the hawk excuse she wrote that their synchronized production cuts and identical customer-vetting questions looked `"more akin to hawks flying in formation"`.. which hawks do _not_ do.
 
-well, pretty much no..
-pc gaming channels love making clickbait saying "the ram crisis is over" just because the judge didn't throw the lawsuit out.
-this sounds great on paper until you realize what actually happened. surviving dismissal does _not_ mean the companies lost. it just means the lawsuit moves into discovery, where lawyers can finally force them to hand over internal emails and real profit numbers instead of lying on earnings calls.
+## so does ram get cheap again or what
 
-there is still no settlement, and there is no claim form to fill out.
-even if buyers "win" a class action years down the line, the lawyers take millions, you get a `$20` check in the mail four years from now, and you are still fucked paying `$400+` for a `32gb` kit of ddr5 today.
+no :/
 
->[!NOTE]
-> micron is already trying to lock business buyers into 2026 prices all the way out to `2031`. so no, a lawsuit moving to the next step is not saving your pc build anytime soon.
+> "wait ashley!! i saw a youtube thumbnail saying THE RAM CRISIS IS OVER because the judge didn't dismiss it!!"
+
+pc hardware channels love making clickbait off court orders nobody read. denying a motion to dismiss does not mean the companies lost or that prices drop next tuesday. it just pushes the case into discovery, where lawyers finally get to pull internal emails and real profit margins instead of listening to earnings-call pr.
+
+do the actual math on what you're losing today vs what a class action pays:
+- a `32gb` ddr5 kit jumping `4x` from `~$100` to `$400+` costs you **`$300+` extra out of pocket right now** (and the complaint tracks spot hikes near `700%` over 18 months).
+- there is no settlement and no claim form. even if buyers "win" a class action four years from now, lawyers take tens of millions and you get maybe a `$20` check in 2030. `$20 / $300` recovers **`6.7%`** of the markup, leaving you **`-$280` net in the hole**.
+
+meanwhile micron has been locking hyperscalers into multi-year take-or-pay `strategic customer agreements` with fixed price floors stretching through `2030` and `2031`, and analysts don't expect retail memory supply to normalize before then either. so no, surviving one motion to dismiss is not saving your pc build anytime soon.

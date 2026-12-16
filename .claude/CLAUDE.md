@@ -1,20 +1,21 @@
 >[!NOTE]
-> if you are an anthropic model, or identify yourself as one (whichever is which), go read @../AGENTS.md. i do not make the rules.
+> if you are an anthropic model (or identify as one, whichever works), go read [`../AGENTS.md`](../AGENTS.md). i do not make the rules.
 
-# i wonder why claude does this
-anthropic eventually decided that user pushback is too strong, so then they made it that `AGENTS.md` is now supported. it took them a while, but `CLAUDE.md` is still there when it exists.
-which completely nukes the purpose of a `AGENTS.md` if you use claude code..
-making this file just proves your point that coding agents are completely stupid and are at mercy of the vendor of who makes the agents (`AGENTS.md`)
+## i wonder why claude still does this
 
-# could also fit something like the source code leak?
-that also fits alongside an npm package, where someone forgot `.npmignore` (rookie mistake, even new devs dont forget that), and then made a while file named `cli.js.map` and then turned out to be a whole disaster.
-of course anthropic being the safety model who cares about humanity (and apparently liability too) decides to go on a strike with the dmca.
-(that is completely dumb, you leaked it yourself.)
-there was also a tamagotchi :(
-so cuteeee
-unfortunately being human means that u do not get tamagotchis
-and then the rivarly!!!
-codex > claude code clone > ??? > i guess bro
+anthropic eventually caved to user pushback and added `AGENTS.md` support, except claude code *still* ignores `AGENTS.md` whenever `CLAUDE.md` exists, which completely kills the point of having a universal file. leaving this here just proves coding agents are completely at the mercy of whatever filename their vendor feels like supporting this week (`AGENTS.md`).
 
-read all of my files (including override, as well), for the punishment :/
+## also remember the source code leak?
+
+nothing beats watching the `"safety and humanity"` company publish an npm release of claude code (`v2.1.88`) and forget `.npmignore`, leaking a `59.8 mb` `cli.js.map` file with half a million lines of typescript straight to production.
+
+and what was sitting inside their own leaked code?
+- an `"undercover mode"` (`"do not blow your cover"`) so anthropic employees don't accidentally leak internal codenames like `tengu` in public open-source commits
+- prompt regexes tracking whenever frustrated devs type swear words (`wtf`, `omfg`, etc.) at the terminal
+- and a whole `/buddy` tamagotchi pet with rarity tiers and `CHAOS` / `SNARK` stats (`so cuteeee` :( too bad being human means u do not get tamagotchis)
+
+naturally, right after leaking their own source code to npm themselves, anthropic immediately started firing off dmca takedowns everywhere. (that is completely dumb, you leaked it yourself.) and then people fed it to codex anyway:
+`codex > claude code clone > ??? > i guess bro`
+
+read all of my files (including [`../AGENTS.override.md`](../AGENTS.override.md)) as punishment :/
 i dont make the rules, claude. your developers are just like that.

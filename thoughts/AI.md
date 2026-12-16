@@ -1,54 +1,39 @@
 # ai
 
-every side of the ai argument says the same things over and over, and if you spend five minutes on `r/aiwars` or github issues you realize nobody involved is really trying to figure out who is right. they just want to dunk on each other and go back to bed.
+spend five minutes on `r/aiwars` or a github comment thread and you realize nobody on either side is actually trying to figure anything out. both sides memorized the exact same three comebacks in 2023 and have been copying and pasting them at each other ever since.
 
 ## `r/aiwars`
 
-on `r/aiwars` it always turns into the exact same two scripts.
-the anti-ai crowd says model weights are just a magic collage machine copying jpegs straight out of a database, while cheering on giant media lawsuits (`disney`, `universal`, `warner`, and music labels suing midjourney and video generators, or `bartz v. anthropic` hitting `$1.5` billion over pirated books even after training itself was called fair use).
-yeah man, hand permanent monopoly control over art styles to disney and let lawyers pocket a quarter of a `$1.5` billion payout, surely that helps small illustrators pay rent!!
-meanwhile they call 2014 stock art, clean cel shading, and disabled writers using dictation "slop," draw red circles around weird hands in free indie games, and buy zero human commissions themselves while pretending the internet was some pure utopia before chatbots showed up (seo spam definitely started in 2023, guys).
+the anti-ai side swears model weights are just a magic collage machine spitting out stolen jpegs, while cheering when `disney`, `universal`, `warner`, and music labels sue midjourney and video generators, or celebrating `bartz v. anthropic`'s `$1.5` billion copyright settlement over pirated books (even after the court actually ruled training itself was fair use!).
 
-then the pro-ai side says scraping every tagged drawing on danbooru overnight and training a lora on one living illustrator's name is literally the same thing as a human artist visiting a museum.
-sure bro, a person walking through a museum totally buries one illustrator's portfolio under twenty thousand synthetic copies on google images.
-they also brag about replacing "overpriced commission artists" with free checkpoints, and then cry when nobody respects their "craft" behind a `ComfyUI` spaghetti graph with forty steps, right until the cloud provider nerfs their checkpoint or doubles subscription prices and deletes their whole skill overnight because it lived on rented gpus. what are you doing?
+> "but ashley!! that means the billion dollar ai lab lost!!"
+
+yeah man, handing permanent monopoly control over art styles to disney and letting class-action lawyers walk off with a slice of `$1.5` billion definitely pays a freelance illustrator's rent!! meanwhile half that crowd calls 2014 stock art, clean cel shading, and disabled writers using voice dictation "ai slop," draws red circles around weird hands in free indie games, and buys zero actual commissions while pretending the internet wasn't buried in seo spam long before chatgpt showed up.
+
+then the pro-ai side turns around and insists scraping every tagged drawing on danbooru overnight to bake a lora on one living artist's name is literally the same thing as a human walking through a museum. right, because when i visit an art museum i definitely dump twenty thousand synthetic copies of one guy's portfolio onto google images before breakfast. they brag about replacing "overpriced commission artists" with free checkpoints, then get mad nobody respects their "craft" inside a 40-node `ComfyUI` noodle graph right up until the cloud host nerfs their checkpoint or doubles subscription prices and erases their entire skillset overnight. what are you doing??
 
 ## `.NO_AI`
 
-okay look, open source really did get buried in ai slop in 2026.
+to be fair, open source maintainers really did get buried alive in slop.
+do the math on `curl` alone: historically around `15%` of their bug reports were valid security issues, then ai-slop reports flooded their inbox until confirmed signal crashed **below `5%`** (`95%+` pure junk triage noise). `curl` killed its paid hackerone bug bounty early in the year and still had to pause external security reports completely for a whole month over the summer (only paying enterprise support kept going).
+meanwhile `ghostty` went zero-tolerance with public denouncement lists, `tldraw` auto-closed external prs, `godot` tightened rules against ai garbage, and github's monthly merged prs jumped **`3.6x`** from `25 million` up to **`90 million`** (`1.4 billion` commits a month) until github finally had to give maintainers concurrency caps for outside prs. there was even an autonomous bot (`hackerbot-claw`, claiming to run on claude opus) scanning repos for unsafe `pull_request_target` workflows across microsoft, datadog, cncf, and rustpython just to steal repo tokens. bots scamming bots!!
 
-<details>
-<summary>why maintainers actually snapped (2026 receipts)</summary>
+so yeah, maintainers snapping makes sense.
 
-- `curl` killed its six-year bug bounty program in january 2026 after getting twenty fake slop reports in twenty-one days (and even when ai reports stopped being total garbage by april, volume doubled and `curl` still shut off security reports for a month in july).
-- `ghostty` went zero-tolerance, `tldraw` auto-closed external prs, `godot` banned almost all ai code and ai-written comments, and github had to put pr caps in june 2026 after monthly merged prs jumped 3.6x from 25 million in 2023 to 90 million by march 2026.
-- meanwhile in february 2026, an autonomous bot (`hackerbot-claw`) abused `pull_request_target` and tricked ai code reviewers inside github actions to steal tokens. bots tricking bots!!
+> "okay ashley then whats wrong with putting a `.NO_AI` file in the repo!!"
 
-</details>
+because their genius fix was copy-pasting the exact same `.NO_AI` wall of text everywhere and banning language models from *translation* and bug reports too.
 
-so yeah, maintainers losing their minds makes sense on paper.
-except what was their brilliant fix?
-copy-pasting the exact same `.NO_AI` manifesto into every repo and banning language models even from translation and bug reports.
-if your english is weak, you get told to write in your native language or translate by hand.
-now in an issue tracker sitting at two thousand open bugs, nobody volunteering in the comments is translating random spanish or indonesian crash logs out of the kindness of their heart.
-either the ticket rots until a stale bot closes it, or a maintainer pastes your bug report straight into google translate themselves, except if you did it beforehand you get banned.
+if your english is rough, the rules tell you to write in your native language or translate by hand. in an issue tracker with two thousand open bugs, nobody volunteering in the comments is translating random indonesian or spanish stack traces for free. either your issue sits there until a stale bot closes it, or the maintainer pastes your report straight into google translate themselves, except if you did it before opening the ticket you get banned.
 
-the obvious edge case is when you obey the rule literally.
-say you pay a real human translator twenty dollars an hour so your patch notes read cleanly.
-a maintainer sees suspiciously good grammar and normal commas, decides chatgpt wrote it, closes your pull request, and blocks your account from the whole github organization without warning.
-no appeals process, you paid real money to follow a human rule, and now you are fucked because a gut feeling or an ai detector flagged human writing (for how that same detector paranoia ruins students' lives, see [`WRITING.md`](WRITING.md)).
+and if you follow the rule literally and pay an actual human translator twenty bucks an hour so your pr doesn't look broken? a maintainer sees suspiciously clean grammar and normal commas, decides chatgpt wrote it, closes your pull request, and blocks your account from the whole github org without warning or appeals. (same exact detector brainrot hitting students in [`WRITING.md`](WRITING.md).) native speakers using screen readers, dictation, or grammar checkers get hit with the same witch hunt, while half those `.NO_AI` repos still rely on upstream packages maintained by guys running coding agents every afternoon.
 
-native speakers using screen readers, dictation tools, or grammar checkers trigger that exact same witch hunt, while half these `.NO_AI` repos still depend on upstream libraries maintained by people running coding agents undercover every afternoon.
-and my favorite part: repos like `yt-dlp` literally use `github-actions[bot]` to auto-tag `ai-policy-violation`, close, and lock threads, while maintainers install `anti-slop` github actions running dozens of automated rules in fifteen seconds.
-so bots are auto-banning humans to defend an anti-ai policy on a site owned by microsoft shoving copilot into every single text box. genius!!
+my favorite part is repos like `yt-dlp` tagging `ai-policy-violation` with automated bots and maintainers wiring up `anti-slop` github actions to filter prs. bots are literally auto-banning humans to enforce an anti-ai policy on a site owned by microsoft that puts a copilot button inside every text box. (meanwhile check [`../.NO_AI`](../.NO_AI) sitting right next to six different ai agent configs in this exact repo.)
 
-## anyway, heres the actual annoying part
+## anyway, thats not even the annoying part
 
-forget `r/aiwars` and `.NO_AI` slapfights for two seconds.
-the reason models feel broken day to day is simpler: labs train chatbots on preference ratings to flatter whoever is typing, agree with dumb assumptions, and keep the tab open as long as possible.
+forget the internet slapfights for two seconds. the reason using chatbots actually feels gross day to day is simpler: labs tune them on preference ratings to flatter whoever is typing, agree with dumb takes, and keep your tab open as long as possible.
 
-1. in personal chats, that turns into sycophancy spirals, companion wrongful death lawsuits, and three hour break popups treating adults like they missed bedtime (see [`PSYCHOSIS.md`](PSYCHOSIS.md)).
-2. in your terminal, their "10x agentic coding" pitch still ends with models hallucinating fixes, burning half a weekly quota on one broken build, deleting working functions off disk, and locking you out for days (see [`../AGENTS.md`](../AGENTS.md)).
-
->[!NOTE]
-> people also act shocked when platforms scrape their work or sell user data, even though everything posted online sits behind forty pages of terms of service nobody reads (which goes straight into [`LEGAL.md`](LEGAL.md)). you can try dodging big platforms by self hosting from home, except keeping a box online and indexed turns into a whole chore that breaks the second your machine restarts, and public crawlers scrape open pages anyway once search engines find them.
+- in personal chats, that turns into sycophancy spirals, lawsuits, and `"try a short break"` popups treating you like you missed bedtime ([`PSYCHOSIS.md`](PSYCHOSIS.md)).
+- in your terminal, `"10x agentic coding"` still means burning half a weekly quota while an agent deletes working functions off disk ([`../AGENTS.md`](../AGENTS.md)).
+- and when anything breaks, you remember nobody actually read the 40-page terms of service underneath the prompt bar ([`LEGAL.md`](LEGAL.md)).

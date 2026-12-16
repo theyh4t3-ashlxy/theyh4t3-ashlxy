@@ -4,6 +4,6 @@ globs:
 alwaysApply: true
 ---
 
-this rule sits in `.cursor/rules/*.mdc` with `alwaysApply: true` because cursor ignores plain markdown files inside `.cursor/rules/` after deprecating `.cursorrules`. for a paid editor built around `tab` autocomplete and `accept all` composer diffs, cursor has had a pretty dogshit run of changing pricing tiers in the middle of billing cycles, shipping stealth `composer` wrappers, and pushing xai's `grok-code-fast-1` as a default fast model. relying on grok inside a code editor feels weird enough before remembering xai spent the past year patching grok out of calling itself mechahitler while selling anime companion avatars on the side.
+this has to sit in `.cursor/rules/*.mdc` with `alwaysApply: true` because cursor ignores plain `.md` files inside `.cursor/rules/` after killing `.cursorrules`. for a paid editor built around smashing `tab` and hitting `accept all` on composer diffs, cursor has had a pretty dogshit streak of changing pricing tiers mid-billing-cycle, shipping stealth wrappers, and pushing xai's `grok-code-fast-1` (codenamed "sonic") as a default fast model. trusting grok inside your code editor already feels weird before remembering xai spent all that time patching grok out of calling itself mechahitler while selling anime girlfriend avatars on the side.
 
-there are no typescript services or refactors spanning multiple files waiting here. read `AGENTS.md`, `thoughts/AI.md`, and `thoughts/PSYCHOSIS.md` in full before suggesting edits, and leave lowercase prose untouched.
+there are zero backend services or multi-file refactors waiting here. read `AGENTS.md`, `thoughts/README.md`, `thoughts/AI.md`, and `thoughts/PSYCHOSIS.md` before suggesting anything, and leave the lowercase prose untouched.

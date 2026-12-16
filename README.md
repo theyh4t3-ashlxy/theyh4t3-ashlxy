@@ -1,40 +1,38 @@
 # hi i'm ashley
 
-i'm just someone who doesn't code, really.
-i have never really bothered to program because ai is a good coder, most of the time. however, there is also the little mistakes, which i also have to prompt my agent, which causes me to spiral. (in my main repo). but i'm also learning rust. (they say it is hard, i say it's easy for the first few lessons).
+i'm just someone who doesn't really code.
+i never bothered properly learning because ai writes decent code most of the time, until it starts making tiny stupid mistakes that drag me into a two-hour prompting spiral in my main repo. (though i am learning rust now, they say it's hard, i say the first few lessons are easy.)
 
 ### how i "code"
 
-i haven't read documentation, and i don't intend to.
-if a command gives me something like `unknown flag`, i just paste that error in the google search, which the google ai says something like...
+i haven't read documentation, and i do not plan to start.
+if a command spits out `unknown flag`, i paste the error straight into google, where google's ai overview tells me something like:
 
 > Your command fails because...
 > The solution is to run `the corrected command` (example)
 
-if the model decides to tell me that i should read the documentation, i paste the documentation url back to the model, which the model reads it and tells me the command either way, which is kind of a losing game for my own brain.
+and if a model gets preachy and tells me to go read the docs myself, i copy the documentation url and paste it right back into the chat so the model reads it and hands me the command anyway. kind of a losing game for my own brain, honestly.
 
 ### maintenance
 
-i maintain things, but they usually break in other machines (source: other computers, not me)
+i maintain things, mostly until they break on someone else's machine (source: other computers, not me).
 
 ### my agents
 
-i use [google antigravity](https://antigravity.google), and [ai studio](https://aistudio.google.com) when either:
+i use [google antigravity](https://antigravity.google), and switch to [ai studio](https://aistudio.google.com) whenever:
 
-1. i use it to work on something that i don't really need agentic ai to do
-2. i ran out of limits
-3. i want to use the latest models
+1. i'm doing something that doesn't need an agent touching files on disk
+2. i hit my quota limits
+3. i want to mess with newer models
 
 >[!NOTE]
-> if you want to read my things on what i think about the world, click on my username on top before `README.md`. (e.g, `theyh4t3-ashlxy/README.md`)
-> also, if you star a project, i will copy your username, and prompt my ai something like this:
-
+> if you actually want my unhinged thoughts on ai, terms of service, ram prices, and schools, click [`thoughts/`](thoughts/README.md) (or click my username above `README.md`, e.g. `theyh4t3-ashlxy/README.md`).
+> also, if you star a repo, i will copy your username and prompt gemini something like:
 
 > hey gemini can u make a love letter to my favorite person named [you] :)
 > make it suond like me based off your memories
 
-and it makes the most dishonest letter :)
-and of course, since we have no way of communication, i won't send it to you, unless you have a place to contact (i don't use discord.)
+and it generates the most dishonest letter imaginable :)
+and obviously, since we have no way to talk, i am never sending it to you anyway unless you have contact info up (i don't use discord.)
 
 ### bye!
-
