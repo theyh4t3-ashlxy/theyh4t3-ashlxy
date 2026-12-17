@@ -29,7 +29,7 @@ inside openai's terms you can literally watch two paragraphs fight each other:
 2. `what you cannot do` says you can't `"automatically or programmatically extract data or Output"` or `"use Output to develop models that compete with OpenAI."`
 3. meanwhile `our use of content` trains on your content by default unless you opt out (warning `"in some cases this may limit the ability of our Services to better address your specific use case"`), and under `corporate domains`, if you ever registered with a work or school email, your org's admin can pull your account in and read your content.
 
-so you "own" the output in the sense that you can paste it into your homework, right up until you try scraping your own outputs or training something on words they literally just assigned to you.
+so you "own" the output for normal commercial or personal work, right up until you try scraping outputs programmatically or training something competing on words they literally just assigned to you.
 
 ## "if we suspect" (and why rogue agents are your fault)
 

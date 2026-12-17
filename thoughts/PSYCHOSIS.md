@@ -50,7 +50,7 @@ throw age checks on a website and people immediately bypass them by buying accou
 same thing hit roblox after their child safety lawsuits, when roblox scrambled and slapped facial estimation onto everyone. and you know what kids did? drew markers over their faces to fake a beard and passed as adults, while teenagers and young adults who just looked normal kept getting flagged as `13` years old.
 
 anyway, back to `c.ai`: ironically, they ended up filing chapter 11 bankruptcy later anyway :/ (doesn't mean it died, just got auctioned off).
-some shell company literally named **`smirks and pangs acquisition llc`** won the consumer app with a `$32m+` bid, plus disney paid `$20m` for an ip license and hired key staff. and **`42` out of `50` state ags (`84%` of u.s. states!!)** piled into the bankruptcy court fighting over user chat logs, so under-18 accounts stayed out of the `smirks and pangs` handoff while `persona` sits right there in the contracts anyway.
+some shell company literally named **`smirks and pangs acquisition llc`** (backed by octave fund i) won the section 363 auction for the consumer app with a `$32m+` bid, plus disney paid `$20m` for an ip license and hired key staff. **`42` out of `50` state ags (`84%` of u.s. states)** piled into the bankruptcy court trying to block the sale over chat histories belonging to `21` million users (including millions of minors), so under-18 accounts stayed out of the `smirks and pangs` handoff while `persona` sits right there in the contracts anyway.
 
 ## `sb 243` (in california) & `article 48`
 

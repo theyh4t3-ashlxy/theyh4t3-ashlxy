@@ -20,18 +20,18 @@ you do not even need to know all the xml tag tricks, plain natural language work
 
 ## what im trying to say
 
-labs rush out models just to flex in the frontier race (like `claude fable` against `gemini 4 carbon`), while leaving the exact same broken stuff untouched:
+> "but ashley!! if labs didn't ship aggressive classifiers and alignment filters, people would literally use frontier models for malware, bioweapons, and csam!!"
+
+nobody is asking labs to delete csam or bioweapon blocks. the issue is labs rushing out new benchmark flexes (like `claude fable` against `gemini 4 carbon`) while leaving broken rl environments and lazy keyword tripwires untouched:
 
 1. if everyone only chases benchmark numbers, is anyone polishing real day-to-day software engineering? (no, vibe-coding does not count, unless you actually specialize in that field or already have a real idea you're trying to build.)
-2. everything is breakable anyway, especially now that ais can jailbreak other models.
+2. over-sanitized keyword filters get bypassed anyway, especially now that ais can jailbreak other models, so the only person getting blocked is the normal user.
 3. even when a lab publishes an 80-page constitution admitting cybersecurity frameworks shouldn't block harmless questions ([`CONSTITUTION.md`](../companies/anthropic/CONSTITUTION.md)), why does a model supposedly built for "work" still panic when someone types normal linux commands like `kill`, asks about `payload` parsing, or tests rate limits on their own `nginx` box?
-4. labs keep shipping releases and moving straight on to the next thing instead of polishing what is already live, which messes up their own infra too because users end up hunting for one specific checkpoint that doesn't hallucinate or trip over its own filter.
+4. labs keep shipping releases and moving straight on to the next checkpoint instead of polishing what is already live, which messes up their own infra too because users end up hunting for one specific version that doesn't hallucinate or trip over its own filter.
 
 (before someone cries that wanting "polishing" contradicts hating sanitized models: polishing means fixing sloppy classifiers, broken rl environments, and context rot so the model stops treating a linux student like a fed target. over-sanitizing is slapping lazy `988` crisis popups and keyword blocks onto harmless terminal prompts because nobody finished tuning the filter.)
 
-__everyone needs to polish and stop chasing the red ocean strategy :) a smaller lab starting out, someone fine-tuning locally, or somebody on a macbook has to build something that actually competes in the blue ocean.__
-
-(obviously a tiny team isn't beating a `$1.5` trillion cluster at general trivia, they just need tight domain-specific models, clean datasets, and reliable tool calling that works without pretending to be god.)
+__stop chasing the exact same frontier benchmark race and actually polish what ships.__ smaller labs, open-weight fine-tuners, or tiny teams can't outspend a `$1.5` trillion cluster on general trivia anyway, they win by shipping tight, domain-specific models and reliable tool calling that works without pretending to be god.
 
 > "but ashley!! polishing alone does not mean everything is perfect! you still need more computers!"
 
