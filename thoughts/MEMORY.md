@@ -6,7 +6,9 @@ openai isn't even a defendant in the lawsuit, even though their stargate deal is
 
 ## "it's just normal ai demand!!" (no it isn't)
 
-to be fair, hardware physics *is* real: hbm takes roughly `~3x` the wafer silicon per gigabyte of ddr5, and cleanroom dram fabs genuinely take years to build. nobody is pretending you can spawn a fab overnight.
+> "but ashley!! hbm literally takes `~3x` the wafer silicon per gigabyte of ddr5 and cleanroom dram fabs take years to build, so isn't that just hardware physics??"
+
+to be fair, hardware physics *is* real: wafer area and fab lead times are actual constraints, and nobody is pretending you can spawn a cleanroom fab overnight (that's the strawman fabs love implying anyone criticizing them believes).
 except physics does not explain why all three companies phased out ddr3 and ddr4 lines together, walked away from normal buyer contracts, started vetting customers with the exact same checklist questions, and refused to ramp conventional dram back up while prices exploded. then samsung and sk hynix signed preliminary deals tied to openai's stargate buildout right before micron wound down `crucial`, its consumer retail brand. think about how dumb that looks if it were pure free-market demand: micron was the __only__ one of the three still selling straight to normal retail consumers while ddr5 prices hit record highs, and instead of cashing in on retail buyers they walked away from consumer channels right as the other two locked in openai.
 
 >[!NOTE]
@@ -22,7 +24,9 @@ on november 14, 2026, u.s. district judge noël wise denied their joint motion t
 
 no :/
 
-pc hardware channels on youtube love running clickbait thumbnails yelling `"THE RAM CRISIS IS OVER"` just because the judge didn't throw the case out. surviving a motion to dismiss does not mean the companies lost or that prices drop next tuesday. it just moves the case into discovery, where plaintiffs finally get internal emails and margin data instead of earnings-call pr.
+> "wait ashley!! i saw a youtube thumbnail saying THE RAM CRISIS IS OVER because the judge didn't dismiss it!!"
+
+classic hardware-youtube strawman off court orders nobody read. surviving a motion to dismiss does not mean the companies lost or that prices drop next tuesday. it just moves the case into discovery, where plaintiffs finally get internal emails and margin data instead of earnings-call pr.
 
 do the actual math on what you're losing today vs what a class action pays:
 - a `32gb` ddr5 kit jumping `4x` from `~$100` to `$400+` costs you **`$300+` extra out of pocket right now** (the complaint tracks far steeper spot hikes over 18 months).

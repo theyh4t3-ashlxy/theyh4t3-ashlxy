@@ -20,7 +20,13 @@ you do not even need to know all the xml tag tricks, plain natural language work
 
 ## what im trying to say
 
-obviously labs *need* real classifiers for malware, bioweapons, and csam, nobody is asking companies to ship zero safety filters (that's the lazy strawman every time someone complains about false positives). the actual issue is labs rushing out new benchmark flexes (like `claude fable` against `gemini 4 carbon`) while leaving broken rl environments and lazy keyword tripwires untouched:
+> "but ashley!! if labs didn't ship aggressive classifiers and alignment filters, people would literally use frontier models for malware, bioweapons, and csam!!"
+
+obviously labs *need* real classifiers for malware, bioweapons, and csam, that part is completely true.
+
+> "so you just want zero safety filters on everything!!"
+
+that's the lazy strawman whenever someone complains about false positives. nobody is asking labs to delete csam or bioweapon blocks. the actual issue is labs rushing out new benchmark flexes (like `claude fable` against `gemini 4 carbon`) while leaving broken rl environments and lazy keyword tripwires untouched:
 
 1. if everyone only chases benchmark numbers, is anyone polishing real day-to-day software engineering? (no, vibe-coding does not count, unless you actually specialize in that field or already have a real idea you're trying to build.)
 2. over-sanitized keyword filters get bypassed anyway, especially now that ais can jailbreak other models, so the only person getting blocked is the normal user.
@@ -31,6 +37,8 @@ obviously labs *need* real classifiers for malware, bioweapons, and csam, nobody
 
 __stop chasing the exact same frontier benchmark race and actually polish what ships.__ smaller labs, open-weight fine-tuners, or tiny teams can't outspend a `$1.5` trillion cluster on general trivia anyway, they win by shipping tight, domain-specific models and reliable tool calling that works without pretending to be god.
 
-to be fair, polishing alone does not fix everything when your hardware is genuinely hitting a wall. sometimes you _do_ need brute force compute (kind of like `distcc` in gentoo using other devices to compile faster) so extra machines can do the heavy lifting while the main model answers back. the issue is most people either have one mediocre computer, no computer at all, or an npu laptop that companies keep pretending is magic when it's still not doing much on its own.
+> "but ashley!! polishing alone does not mean everything is perfect! you still need more computers!"
+
+you're right, and that's a fair pushback. sometimes you _do_ need brute force compute (kind of like `distcc` in gentoo using other devices to compile faster) so extra machines can do the heavy lifting while the main model answers back. the issue is most people either have one mediocre computer, no computer at all, or an npu laptop that companies keep pretending is magic when it's still not doing much on its own.
 
 for the rest of the "just run local / chinese models" argument, see [`LOCAL.md`](LOCAL.md).
