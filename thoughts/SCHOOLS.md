@@ -9,11 +9,11 @@ yeah, that's the steelman and it's actually true: struggling through hard materi
 
 > "so you just hate homework because you want to cheat and never learn anything!!"
 
-except that's the strawman people jump to the second you criticize modern high school. nobody is anti-learning, the lie is pretending modern classes are giving kids productive struggle instead of formatted busywork. what happens when a student has a learning disability, down syndrome, or autism, or when asking `"why?"` in class gets mocked with social fallout for months? when nobody in the building answers a question without clowning on you, an autocomplete tab at 11pm isn't "ruining learning," it is literally the only patient tutor available.
+except that's the strawman people jump to the second you criticize modern high school. nobody is anti-learning, the lie is pretending modern classes are giving kids productive struggle instead of formatted busywork. what happens when a student has a learning disability, down syndrome, or autism, or when asking `"why?"` in class gets mocked with social fallout for months? when nobody in the building answers a question without clowning on you, an autocomplete tab at 11pm becomes the only patient tutor available.
 
 > "okay ashley then what are underpaid teachers supposed to do when `62%` of kids use ai on homework and nobody wants to spend sunday night grading 90 identical chatgpt essays??"
 
-fair, grading `90` copy-pasted essays on a sunday night while underpaid and burned out really *is* miserable. except installing keystroke spyware (`draftback`, `brisk`, all of them, see [`WRITING.md`](WRITING.md)) does not fix a broken assignment, it just turns every google doc into a panopticon while any kid with a second monitor retypes at `65` wpm and walks right past it. if an entire assignment boils down to "turn in five compliant paragraphs nobody wants to read so a district dashboard hits a `gpa` target," policing keystrokes is just defending paperwork.
+fair, grading `90` copy-pasted essays on a sunday night while underpaid and burned out really *is* miserable. except installing keystroke spyware (`draftback`, `brisk`, all of them, see [`WRITING.md`](WRITING.md)) turns every google doc into a panopticon while any kid with a second monitor retypes at `65` wpm and walks right past it. if an entire assignment boils down to "turn in five compliant paragraphs nobody wants to read so a district dashboard hits a `gpa` target," policing keystrokes is just defending paperwork.
 
 ## ~~"it's not about abandoning school, but changing the model"~~ (it's not x, it's y)
 

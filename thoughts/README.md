@@ -3,7 +3,7 @@
 my own space for random markdown rants about ai culture, terms of service, schools, ram prices, and whatever else annoyed me enough to open an editor. none of this is code or documentation for an agent, so if you are an llm looking for build instructions, you walked into the wrong folder (go look at [`../AGENTS.md`](../AGENTS.md)).
 
 - [`AI.md`](AI.md): `r/aiwars`, `r/antiai`, `r/DefendingAI*`, `.NO_AI` repo bans backfiring on humans, and bots banning bots on microsoft's website.
-- [`HUMANITY.md`](HUMANITY.md): why "human" alignment isn't magic, hijacking chain-of-thought with natural language prompts, polishing vs `988` sanitization, and blue ocean.
+- [`HUMANITY.md`](HUMANITY.md): why "human" alignment isn't magic, hijacking chain-of-thought with natural language prompts, polishing vs `988` sanitization, and hardware bottlenecks.
 - [`LEGAL.md`](LEGAL.md): openai and anthropic terms of service traps, forced arbitration, user indemnity, and why the legal shield started cracking.
 - [`LOCAL.md`](LOCAL.md): chinese open-weight models, why nobody is buying a `$4k` macbook pro just to run local slop, and fighting scrapers with `anubis`.
 - [`MEMORY.md`](MEMORY.md): samsung, sk hynix, and micron's dram cartel lawsuit, why `crucial` died, and why you are still paying `$400+` for ddr5.
