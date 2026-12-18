@@ -9,13 +9,9 @@ do the actual reddit math first because the numbers alone are funny:
 
 ## the pro, anti, and "neutral" circus
 
-> "but ashley!! labs scraped millions of artists' work without paying or asking, trained on pirated books, and now sell subscriptions competing with the exact people they scraped!!"
+the anti-ai crowd actually has a real point on labor and scraping: paying freelancers less while selling monthly subscriptions built on scraped art and pirated books *does* suck, and *bartz v. anthropic* ended in a `$1.5 billion` copyright settlement (approved mid-2026) specifically because anthropic hoarded pirated book datasets like libgen. (meanwhile on the frontier safety side, even `gpt-6.3 astra`'s december 2026 system card had to benchmark protein predictions like shp2 because capability claims outrun verification.)
 
-yeah, and that part actually *does* suck. paying freelancers less while selling monthly subscriptions built on scraped catalogs isn't "democratizing art," and *bartz v. anthropic* ended in a `$1.5 billion` copyright settlement (approved mid-2026) specifically because anthropic hoarded pirated book datasets like libgen. (meanwhile on the frontier safety side, even `gpt-6.3 astra`'s december 2026 system card had to benchmark protein predictions like shp2 because capability claims outrun verification.)
-
-> "okay then!! why are you still roasting the anti-ai crowd?!"
-
-because cheering giant entertainment lawsuits hands media conglomerates permanent copyright fences over visual styles while on the ground, anti witch hunts keep eating random normal people alive. an indie dev on `r/aiwars` hired real human artists and musicians, used llms plus native-speaker review strictly for game translations (saving `$2k` to `$3k` per language), disclosed it honestly on steam, and immediately got ratioed as `"slop"` while huge publishers run ai quietly without disclosing shit. another guy remaking a 20-year-old ps2 horror game (`haunting ground`) got every update (even his *goodbye* post) deleted by the fan community just for touching ai. what are we doing??
+where the anti-ai camp loses me is cheering giant entertainment lawsuits that hand media conglomerates permanent copyright fences over visual styles while on the ground, anti witch hunts keep eating random normal people alive. on `r/aiwars`, the developer behind the indie game *contested space* hired real human artists and musicians, used llms plus native-speaker review strictly for game translations (saving `$2k` to `$3k` per language), disclosed it honestly on steam, and immediately got ratioed as `"slop"` by people treating localization the same as mass asset flips while huge publishers run ai quietly without disclosing shit. another guy remaking capcom's ps2 horror game *haunting ground* got every update (even his *goodbye* post) deleted by the fan community just for touching ai. what are we doing??
 
 then the pro-ai side acts just as delusional from the opposite direction. they spam `"ai anime singularity"` over `kling` clips, wave around linus torvalds or hatsune miku's creator calling ai `"a new pen tool"`, celebrate solo devs `"vibe-coding"` breakout steam hits (`slotbound`), and still insist scraping every drawing on danbooru into a lora named after one living artist is identical to walking through a museum. a person walking through a museum does not bury one illustrator's portfolio under twenty thousand synthetic copies on search engines, and crying when nobody respects your `40`-node `ComfyUI` graph gets hilarious the minute a cloud host nerfs the checkpoint or doubles subscription prices and deletes your whole skill overnight.
 
@@ -25,9 +21,7 @@ and right in the middle sits the `"neither pro nor anti"` moderate crowd, droppi
 
 open source definitely got flooded in slop: daniel stenberg watched genuine verified bug reports in `curl` crash from `~15%` down to under `5%` (`95%+` hallucinated noise) before shutting down `curl`'s monetary bug bounty program on january 31, 2026, and early-2026 autonomous campaigns like `hackerbot-claw` actively exploited misconfigured github actions workflows across major repos.
 
-> "okay ashley then whats wrong with putting a `.NO_AI` file in the repo!!"
-
-because copy-pasting an honor-code `.NO_AI` manifesto and banning language models even from *translation* and bug reports stops zero automated spam and only punishes humans.
+maintainers putting up `.NO_AI` files are reacting to a very real spam problem, and nobody blames them for wanting bot pull requests gone. the problem is copy-pasting an honor-code `.NO_AI` manifesto and banning language models even from *translation* and bug reports stops zero automated spam and only punishes humans.
 
 if your english is rough, `.NO_AI` rules tell you to write in your native language and hope a volunteer translates it by hand. in an issue tracker with two thousand open bugs, nobody in the comments is translating random indonesian or spanish crash logs for free. either your ticket rots until a stale bot closes it, or the maintainer pastes your bug straight into google translate themselves, except if *you* translated it first you get banned.
 

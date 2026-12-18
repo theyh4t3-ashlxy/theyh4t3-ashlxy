@@ -1,15 +1,13 @@
 # the ai writing epidemic (and why detectors suck)
 
-everyone swears ai detectors are reliable right up until `gptzero` flags parts of the u.s. constitution or the bible at `80%` to `90%` ai.
+everyone swears ai detectors are reliable right up until `gptzero` or `zerogpt` flags parts of the u.s. constitution or the bible at `90%` to `100%` ai.
 meanwhile, feed a current model three paragraphs of your own draft first so it locks onto your voice, tell it to drop the corporate stiffness so a professor enforcing a strict `0%` rule doesn't fail you, and suddenly detectors swear a human typed every word.
 
 ## the "ai rots your brain" studies
 
 the loudest echo chamber right now is schools screaming that ai ruined students' brains because kids dump homework into a prompt box.
 
-> "but ashley!! that mit study literally proved chatgpt melts your brain!!"
-
-did anyone read past the headline on that? the mit media lab preprint (*"your brain on chatgpt"*, kosmyna et al., 2025) hooked `54` writers up to 32-electrode eeg caps across three timed sat-style essay sessions, and only `18` (`33.3%`) finished the fourth crossover session. yes, the llm-only group showed weaker neural connectivity and ~`83%` struggled to quote their own essays right after, EXCEPT the group that wrote on their own *first* and used chatgpt *second* kept strong brain activity and memory recall (and the authors themselves noted the `n=18` crossover sample was small).
+the strongest version of their point is backed by actual studies, except nobody reads past the headline on them. the mit media lab preprint (*"your brain on chatgpt"*, kosmyna et al., 2025) hooked `54` writers up to 32-electrode eeg caps across three timed sat-style essay sessions, and only `18` (`33.3%`) finished the fourth crossover session. yes, the llm-only group showed weaker neural connectivity and ~`83%` struggled to quote their own essays right after, EXCEPT the group that wrote on their own *first* and used chatgpt *second* kept strong brain activity and memory recall (and the authors themselves noted the `n=18` crossover sample was small).
 
 look at the other numbers people keep waving around without reading the methods too:
 - **the `26,811`-student homework paper (*"the generative ai learning penalty"*, stockholm university & university of hong kong cepr working paper, `30` months):** kids using ai got `+18%` higher homework scores in `30%` less time, then watched monthly closed-book exam scores drop `-20%` (with college entrance scores down `18%` to `24%`) because roughly `80%` of the drop came from outsourcing effort, while students who used ai as a supplement without cutting study time avoided the penalty.
@@ -20,9 +18,7 @@ worse, students who actually spend weeks writing essays themselves still get fla
 
 ## "just turn on google docs version history!!"
 
-> "wait ashley cant you just check revision history to prove you wrote it??"
-
-cool on paper, completely broken the second you look at how normal people actually write:
+on paper, checking revision history sounds like an obvious way to prove you wrote your own paper. in practice, the usual strawman is claiming `"only people cheating write offline and paste text in"` as if normal people don't draft outside google docs:
 
 1. **offline markdown writers:** you draft the whole thing in obsidian, neovim, or a plain `.md` file and paste it into google docs at the end, so your revision history looks like one giant chatgpt paste.
 2. **honest brainstormers:** you used ai for an outline, rewrote every paragraph yourself, and pasted chunks over. congrats, you tripped a keystroke extension and failed under a blanket "no ai" rule anyway.
@@ -39,12 +35,12 @@ plenty of people just like markdown because it is fast, clean, and takes two day
 
 ## so what do you do about detectors?
 
-> "but ashley!! if detectors are broken and `62%` of students admit using ai on homework, what else are teachers supposed to check?!"
+the genuine dilemma for teachers is real: if `62%` of students admit using ai on homework and automated detectors flip coins, grading essay-heavy classes turns into a mess. meanwhile the lazy strawman response to anyone criticizing detectors is `"so you just want kids to cheat with zero checks??"` as if pointing out a `61.22%` false-positive rate means defending plagiarism instead of refusing to use a broken tool.
 
-not a coin-flip probability bar that even `gptzero` admits isn't proof while ai companies disclaim output accuracy in their own terms ([`LEGAL.md`](LEGAL.md)).
+whatever the solution is, it isn't a coin-flip probability bar that even `gptzero` admits isn't proof while ai companies disclaim output accuracy in their own terms ([`LEGAL.md`](LEGAL.md)).
 if you actually write in markdown or offline editors under a strict `0%` syllabus, keep local git commit history, timestamped draft folders, or offer a two-minute oral walkthrough of your sources so you have receipts outside google docs. everyone still shouting `"look for em dashes and the word myriad"` is stuck in 2022 anyway; give a current model a couple samples of how you talk and it sails right under detector thresholds ([`HUMANITY.md`](HUMANITY.md)).
 
-(if you came for the rant on why schools themselves are broken, homeschooling, and the prussian education model, i moved all that to [`SCHOOLS.md`](SCHOOLS.md).)
+(if you came for the rant on why schools themselves are broken and why homeschooling hits a wall, i moved all that to [`SCHOOLS.md`](SCHOOLS.md).)
 
 >[!NOTE]
 > i wrote the core of this with my own hands, no corporate polish. (and yes, models try to inject swearing into every sentence when you tell them not to sound sanitized, which makes it look comical. informal naming stays too, deal with it.)

@@ -15,11 +15,7 @@ technically openai gives you a `30-day` window (`openai.com/form/arbitration-opt
 
 meanwhile, if openai wants to sue *you* over ip or abuse, they skip arbitration and run to court for an injunction. and if *they* mess up? aggregate liability stops at the greater of `12 months` of fees or `$100` (`$240` if you're paying `$20/mo` for plus, `$2,400` on `$200/mo` pro).
 
-anthropic actually skips forced arbitration on consumer accounts (`claude.ai` / `pro` / `max` / `ultra`) and sends disputes to state or federal courts in san francisco under `section 13` (commercial/api plans still have mandatory arbitration).
-
-> "wait ashley!! no forced arbitration on claude.ai sounds way better than openai!!"
-
-right up until you read `section 11`: anthropic cuts your liability cap in half to the greater of **`6 months` of fees or `$100`** (`$120` on `$20/mo` pro, literally twenty bucks above the `$100` floor, or `$600` on `$100` max and `$1,200` on `$200` ultra), excludes all consequential damages, and hits regular individual users with broad **one-way indemnification** (`openai` only puts indemnity on businesses and organizations, whereas anthropic makes *individual users* agree to pay anthropic's damages and attorneys' fees for any claims tied to your use, your materials, your actions, or anything you build with claude, while anthropic gets exclusive control of the defense!).
+anthropic actually skips forced arbitration on consumer accounts (`claude.ai` / `pro` / `max` / `ultra`) and sends disputes to state or federal courts in san francisco under `section 13` (commercial/api plans still have mandatory arbitration). on paper that sounds way better than openai's `nam` batching, right up until you read `section 11`: anthropic cuts your liability cap in half to the greater of **`6 months` of fees or `$100`** (`$120` on `$20/mo` pro, literally twenty bucks above the `$100` floor, or `$600` on `$100` max and `$1,200` on `$200` ultra), excludes all consequential damages, and hits regular individual users with broad **one-way indemnification** (`openai` only puts indemnity on businesses and organizations, whereas anthropic makes *individual users* agree to pay anthropic's damages and attorneys' fees for any claims tied to your use, your materials, your actions, or anything you build with claude, while anthropic gets exclusive control of the defense!).
 
 ## "you own the output" (except when you actually use it)
 
@@ -43,9 +39,7 @@ so labs sell autonomous coding agents, write contracts pushing the damage onto *
 
 ## "just dont click agree!! nobody forced you!!"
 
-> "ashley if you hate the terms so much then stop using ai or self host!! nobody forced you to click accept!!"
-
-except almost everything online hides behind the exact same clickwrap wall now, and even if you do self host ([`LOCAL.md`](LOCAL.md)), companies act clueless when consent goes the other way. google caught an active class action (`thele v. google`) alleging it quietly turned gemini `"smart features"` on by default inside gmail, chat, and meet without clearly asking, and platforms scrape public repos ignoring `.NO_AI` files ([`AI.md`](AI.md)). calling a 40-page legal wall "consent" when someone just wanted to debug a config at 2 am is already funny, nobody is filling out `30-day` arbitration opt-out forms like they're applying for a mortgage.
+the easiest strawman in any terms-of-service thread is `"nobody forced you to click accept, just read the tos or stop using software"`, except almost everything online hides behind the exact same clickwrap wall now, and even if you do self host ([`LOCAL.md`](LOCAL.md)), companies act clueless when consent goes the other way. google caught an active class action (`thele v. google`) alleging it quietly turned gemini `"smart features"` on by default inside gmail, chat, and meet without clearly asking, and platforms scrape public repos ignoring `.NO_AI` files ([`AI.md`](AI.md)). calling a 40-page legal wall "consent" when someone just wanted to debug a config at 2 am is already funny, nobody is filling out `30-day` arbitration opt-out forms like they're applying for a mortgage.
 
 ## why the legal shield started cracking
 

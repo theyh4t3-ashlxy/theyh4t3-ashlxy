@@ -8,7 +8,7 @@ my own space for random markdown rants about ai culture, terms of service, schoo
 - [`LOCAL.md`](LOCAL.md): chinese open-weight models, why nobody is buying a `$4k` macbook pro just to run local slop, and fighting scrapers with `anubis`.
 - [`MEMORY.md`](MEMORY.md): samsung, sk hynix, and micron's dram cartel lawsuit, why `crucial` died, and why you are still paying `$400+` for ddr5.
 - [`PSYCHOSIS.md`](PSYCHOSIS.md): talking to ai too long, sycophancy spirals, `c.ai` lawsuits/bankruptcy, `persona` age checks, and break popups.
-- [`SCHOOLS.md`](SCHOOLS.md): "learning needs friction," hostile classrooms, chatbot school-reform slogans, immigrant parents, and the prussian factory model.
+- [`SCHOOLS.md`](SCHOOLS.md): "learning needs friction," hostile classrooms, chatbot school-reform slogans, immigrant parents, and homeschooling limits.
 - [`WRITING.md`](WRITING.md): why `gptzero`, `turnitin`, and google docs keystroke tracking flag normal humans while letting real cheaters walk right past.
 
 company-specific teardowns and live chatbot tests live separately over in [`../companies/`](../companies/README.md) (`openai/`, `anthropic/`, and `google/`).
