@@ -8,7 +8,7 @@ random markdown rants about ai culture, terms of service, schools, ram prices, a
 - [`LEGAL.md`](LEGAL.md): openai and anthropic consumer terms, forced arbitration batching, one-way indemnity, and training opt-out overrides.
 - [`LOCAL.md`](LOCAL.md): chinese open-weight models, why a `16gb` laptop chokes on frontier weights, and fighting scrapers with `anubis`.
 - [`MEMORY.md`](MEMORY.md): samsung, sk hynix, and micron's dram cartel lawsuit, why `crucial` got killed, and why ddr5 stays `$400+`.
-- [`NO_AI.md`](NO_AI.md): `curl`'s bug bounty shutdown, `hackerbot-claw`, `.NO_AI` manifestos banning translators, and bots banning humans on microsoft's site.
+- [`NO_AI.md`](NO_AI.md): `curl`'s bug bounty shutdown, `hackerbot-claw`, `.NO_AI` manifestos banning translators, bots banning humans on microsoft's site, and `whynoai.info`.
 - [`PSYCHOSIS.md`](PSYCHOSIS.md): talking to chatbots too long, sycophancy loops, `c.ai` bankruptcy, `persona` age checks, and break popups.
 - [`SCHOOLS.md`](SCHOOLS.md): "learning needs friction," compliance busywork, homeschooling walls, and school reform slogans.
 - [`STUDIES.md`](STUDIES.md): the mit eeg preprint, the `26,811`-student homework paper, microsoft/cmu, and rand 2025.
