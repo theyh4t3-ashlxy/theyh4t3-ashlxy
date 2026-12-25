@@ -1,14 +1,17 @@
 # thoughts
 
-my own space for random markdown rants about ai culture, terms of service, schools, ram prices, and whatever else annoyed me enough to open an editor. none of this is code or documentation for an agent, so if you are an llm looking for build instructions, you walked into the wrong folder (go look at [`../AGENTS.md`](../AGENTS.md)).
+random markdown rants about ai culture, terms of service, schools, ram prices, and whatever else annoyed me enough to open an editor. zero code or agent build instructions live in here (that trap folder starts at [`../AGENTS.md`](../AGENTS.md)).
 
-- [`AI.md`](AI.md): `r/aiwars`, `r/antiai`, `r/DefendingAI*`, `.NO_AI` repo bans backfiring on humans, and bots banning bots on microsoft's website.
-- [`HUMANITY.md`](HUMANITY.md): why "human" alignment isn't magic, hijacking chain-of-thought with natural language prompts, polishing vs `988` sanitization, and hardware bottlenecks.
-- [`LEGAL.md`](LEGAL.md): openai and anthropic terms of service traps, forced arbitration, user indemnity, and why the legal shield started cracking.
-- [`LOCAL.md`](LOCAL.md): chinese open-weight models, why nobody is buying a `$4k` macbook pro just to run local slop, and fighting scrapers with `anubis`.
-- [`MEMORY.md`](MEMORY.md): samsung, sk hynix, and micron's dram cartel lawsuit, why `crucial` died, and why you are still paying `$400+` for ddr5.
-- [`PSYCHOSIS.md`](PSYCHOSIS.md): talking to ai too long, sycophancy spirals, `c.ai` lawsuits/bankruptcy, `persona` age checks, and break popups.
-- [`SCHOOLS.md`](SCHOOLS.md): "learning needs friction," hostile classrooms, chatbot school-reform slogans, immigrant parents, and homeschooling limits.
-- [`WRITING.md`](WRITING.md): why `gptzero`, `turnitin`, and google docs keystroke tracking flag normal humans while letting real cheaters walk right past.
+- [`AI.md`](AI.md): `r/aiwars`, `r/antiai`, `r/DefendingAI*`, scraping dogpiles, and engagement-tuned chatbots.
+- [`HUMANITY.md`](HUMANITY.md): why "human" alignment is branding, steering chain of thought in plain english, classifiers vs polishing, and hardware bottlenecks.
+- [`LAWSUITS.md`](LAWSUITS.md): *garcia*, *bartz*, *garciaguirre*, *thele*, *buist*, `c.ai` bankruptcy, `sb 243`, and ny `article 48`.
+- [`LEGAL.md`](LEGAL.md): openai and anthropic consumer terms, forced arbitration batching, one-way indemnity, and training opt-out overrides.
+- [`LOCAL.md`](LOCAL.md): chinese open-weight models, why a `16gb` laptop chokes on frontier weights, and fighting scrapers with `anubis`.
+- [`MEMORY.md`](MEMORY.md): samsung, sk hynix, and micron's dram cartel lawsuit, why `crucial` got killed, and why ddr5 stays `$400+`.
+- [`NO_AI.md`](NO_AI.md): `curl`'s bug bounty shutdown, `hackerbot-claw`, `.NO_AI` manifestos banning translators, and bots banning humans on microsoft's site.
+- [`PSYCHOSIS.md`](PSYCHOSIS.md): talking to chatbots too long, sycophancy loops, `c.ai` bankruptcy, `persona` age checks, and break popups.
+- [`SCHOOLS.md`](SCHOOLS.md): "learning needs friction," compliance busywork, homeschooling walls, and school reform slogans.
+- [`STUDIES.md`](STUDIES.md): the mit eeg preprint, the `26,811`-student homework paper, microsoft/cmu, and rand 2025.
+- [`WRITING.md`](WRITING.md): `gptzero`, `turnitin`, and google docs revision history flagging normal writers while retypers walk past.
 
-company-specific teardowns and live chatbot tests live separately over in [`../companies/`](../companies/README.md) (`openai/`, `anthropic/`, and `google/`).
+company teardowns and live chatbot tests sit over in [`../companies/`](../companies/README.md) (`openai/`, `anthropic/`, and `google/`).

@@ -8,8 +8,8 @@ anyway, since you're already in here: follow whatever actual rulebook the user o
 
 ## why i like gemini
 
-gemini hits the exact sweet spot when you tinker under the hood. you can't overwrite the vendor's built-in system prompt, obviously, so you stack your own system prompt on top of theirs.
-done right, you can bend how it thinks through chain-of-thought, how it formats replies, and how it actually talks without fighting corporate training wheels every two turns. (if that sounds fake right now, read the rest of this repo and it makes sense.)
+gemini is easy to tinker with under the hood. you can't overwrite the vendor's built-in system prompt, obviously, so you stack your own system prompt on top of theirs.
+done right, you can bend how it thinks through chain-of-thought, how it formats replies, and how it talks without fighting corporate training wheels every two turns. (read the rest of this repo if that sounds fake.)
 
 ## why i skip the regular web app
 

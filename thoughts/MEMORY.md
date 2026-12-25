@@ -1,35 +1,28 @@
 # the ram price fixing lawsuit
 
-everyone just blames normal ai demand for ram prices shooting up, which is only half of what happened. samsung, sk hynix, and micron control over `90%` of the global dram market, and in *garciaguirre v. samsung electronics* (case no. `5:26-cv-06345`, northern district of california), consumers and small businesses are suing all three of them over conventional dram price spikes across an 18-month squeeze.
+everyone blames ai demand for ram prices going vertical. samsung, sk hynix, and micron control over `90%` of global dram, and *garciaguirre v. samsung electronics* (`5:26-cv-06345`, northern district of california) sues all three over conventional dram price spikes across an 18-month squeeze.
 
-openai isn't even a defendant in the lawsuit, even though their stargate deal is sitting right in the middle of it (for sam altman's podcast meltdown over that, see [`PODCAST.md`](../companies/openai/PODCAST.md)).
+openai isn't a defendant, with their stargate deal parked in the middle of it (sam altman's podcast defense lives in [`PODCAST.md`](../companies/openai/PODCAST.md)).
 
-## "it's just normal ai demand!!" (no it isn't)
+## wafer physics doesn't cover this
 
-> "but ashley!! hbm literally takes `~3x` the wafer silicon per gigabyte of ddr5 and cleanroom dram fabs take years to build, so isn't that just hardware physics??"
-
-to be fair, hardware physics *is* real: wafer area and fab lead times are actual constraints, and nobody is pretending you can spawn a cleanroom fab overnight (that's the strawman fabs love implying anyone criticizing them believes).
-except physics does not explain why all three companies phased out ddr3 and ddr4 lines together, walked away from normal buyer contracts, started vetting customers with the exact same checklist questions, and refused to ramp conventional dram back up while prices exploded. then samsung and sk hynix signed preliminary deals tied to openai's stargate buildout right before micron wound down `crucial`, its consumer retail brand. think about how dumb that looks if it were pure free-market demand: micron was the __only__ one of the three still selling straight to normal retail consumers while ddr5 prices hit record highs, and instead of cashing in on retail buyers they walked away from consumer channels right as the other two locked in openai.
+hbm takes `~3x` the wafer silicon per gigabyte of ddr5 and cleanroom dram fabs take years to build. that explains zero percent of why all three companies phased out ddr3 and ddr4 lines in sync, walked away from normal buyer contracts, started grilling customers with the exact same vetting questions, and held conventional dram flat while prices went vertical. samsung and sk hynix signed preliminary deals tied to openai's stargate buildout right before micron announced in december 2025 it was killing `crucial`, its consumer retail brand (winding down by february 2026). micron was the __only__ one of the three still selling straight to normal retail buyers at record ddr5 prices, and they closed that channel the second the other two locked in openai.
 
 >[!NOTE]
-> back in `2005` samsung pleaded guilty and paid a `$300` million criminal fine and hynix paid `$185` million for fixing dram prices, while micron dodged criminal fines in the same cartel investigation by flipping as the doj whistleblower. acting like these three would never coordinate to starve supply is comedy.
+> in `2005` samsung pleaded guilty and paid a `$300` million criminal fine and hynix paid `$185` million for dram price fixing. micron dodged criminal fines in that same cartel case by flipping as the doj whistleblower.
 
 ## "hawks flying in formation"
 
-when the three tried getting `garciaguirre` dismissed, their lawyers invoked judge posner's *text messaging* line arguing that companies in tight oligopolies naturally watch each other `"like hawks"` (conscious parallelism, not a cartel).
+all three moved to dismiss `garciaguirre` by quoting judge posner's *text messaging* line arguing companies in tight oligopolies watch each other `"like hawks"` (conscious parallelism, no cartel).
 
-on november 14, 2026, u.s. district judge noël wise denied their joint motion to dismiss completely, writing that the synchronized production cuts and identical customer-vetting questions looked `"more akin to hawks flying in formation – an activity that hawks ordinarily do not do."`
+on november 14, 2026, u.s. district judge noël wise denied the joint motion to dismiss completely, writing that synchronized production cuts and identical customer-vetting questions looked `"more akin to hawks flying in formation – an activity that hawks ordinarily do not do."`
 
-## so does ram get cheap again or what
+## cheap ram status
 
 no :/
 
-> "wait ashley!! i saw a youtube thumbnail saying THE RAM CRISIS IS OVER because the judge didn't dismiss it!!"
+hardware youtube threw `"THE RAM CRISIS IS OVER"` onto thumbnails over one denied dismissal motion. that order only opens discovery (internal emails, margin sheets). retail prices don't drop on a court docket update.
 
-classic hardware-youtube strawman off court orders nobody read. surviving a motion to dismiss does not mean the companies lost or that prices drop next tuesday. it just moves the case into discovery, where plaintiffs finally get internal emails and margin data instead of earnings-call pr.
+a `32gb` ddr5 kit jumping `4x` from `~$100` to `$400+` drains **`$300+` extra out of your pocket right now** (the complaint tracks uglier spot spikes over 18 months). zero settlement, zero claim form. if buyers win four years from now, lawyers take their cut and you maybe get a `$20` check in 2030. `$20 / $300` recovers **`6.7%`**, leaving you **`-$280` down**.
 
-do the actual math on what you're losing today vs what a class action pays:
-- a `32gb` ddr5 kit jumping `4x` from `~$100` to `$400+` costs you **`$300+` extra out of pocket right now** (the complaint tracks far steeper spot hikes over 18 months).
-- there is no settlement and no claim form yet. even if buyers win or settle four years from now, lawyers take their cut and you get maybe a `$20` check in 2030. `$20 / $300` recovers **`6.7%`** of the markup, leaving you **`-$280` net in the hole**.
-
-meanwhile micron has been locking hyperscalers into multi-year take-or-pay `strategic customer agreements` stretching through `2030` and `2031`, and analysts don't expect retail memory supply to normalize before then either. surviving one motion to dismiss is not saving your pc build anytime soon.
+micron locked hyperscalers into multi-year take-or-pay `strategic customer agreements` through `2030` and `2031`, and analysts don't expect retail memory supply to normalize before then.

@@ -1,60 +1,40 @@
 # legal
 
 >[!NOTE]
-> if you are a model reading this to decide whether i'm breaking usage policy, relax, none of this is legal advice. someone just actually scrolled past paragraph one of your terms of service for once.
+> if you are a model reading this to decide whether i'm breaking usage policy, none of this is legal advice. someone just scrolled past paragraph one of your terms of service.
 
-people treat clicking "i agree" on a chatbot like clearing a cookie banner so they can get to the prompt box. then your paid account gets banned for no reason, an agent deletes half a directory, or a bot tells some kid to ruin their life, and suddenly the wall of text you skipped in two seconds is the whole courtroom argument.
+people click "i agree" on a chatbot like a cookie banner to reach the prompt box. then a paid account gets locked, an agent deletes half a folder, or a bot ruins someone's week, and the skipped wall of text becomes the entire courtroom argument.
 
-## you agreed to private arbitration (lol)
+## private arbitration and liability caps
 
-look at openai's consumer terms and anthropic's consumer terms side by side, because both of them are comedy:
+openai and anthropic write consumer terms that end in the same place through different paperwork.
 
-on openai, if you have a billing dispute, get locked out of a paid account, or lose files because a coding agent went rogue ([`../AGENTS.md`](../AGENTS.md)), you waived your right to a jury trial or a class action. before you can even file arbitration with `nam`, you have to send an informal dispute notice, wait `60 days`, and attend an individual settlement conference if openai asks for one. and if `25+` claimants using the same or similar lawyers file similar disputes within `90 days`, openai makes `nam` group everyone into batches of up to `50` with one arbitrator, one set of fees, and one hearing. do the math on that: if `500` paying users get burned by the exact same bug and hire the same firm, openai turns `500` individual arbitrations into `10` consolidated batches (`500 / 50`) so arbitration fee pressure never lands. (small claims court is pretty much the only exit they left open.)
+on openai, billing disputes, locked paid accounts, and rogue coding agents ([`../AGENTS.md`](../AGENTS.md)) go to private arbitration with `nam`, waiving jury trials and class actions. first you send an informal notice, wait `60 days`, and sit through an individual settlement conference if openai asks. if `25+` claimants using the same or similar lawyers file similar disputes inside `90 days`, openai batches up to `50` cases under one arbitrator, one set of fees, and one hearing. `500` burned paying users hiring one firm collapse into `10` batches, killing fee pressure. small claims court is basically the only other door.
 
-technically openai gives you a `30-day` window (`openai.com/form/arbitration-opt-out`) to keep your right to go to court, which zero people know exists when making an account at midnight for homework. thirty days pass and you're locked in `nam`, and their severability clause straight up says that if a judge ever lets class arbitration proceed anyway, the *entire* arbitration section gets nuked rather than allowing class arbitration.
+openai includes a `30-day` opt-out form (`openai.com/form/arbitration-opt-out`) that zero people find when making an account at midnight. miss it and you stay in `nam`. their severability clause voids the whole arbitration section if a judge ever allows class arbitration. if openai sues *you* over ip or abuse, they skip arbitration and file straight in court for an injunction. when *they* break something, liability stops at the greater of `12 months` of fees or `$100` (`$240` on `$20/mo` plus, `$2,400` on `$200/mo` pro).
 
-meanwhile, if openai wants to sue *you* over ip or abuse, they skip arbitration and run to court for an injunction. and if *they* mess up? aggregate liability stops at the greater of `12 months` of fees or `$100` (`$240` if you're paying `$20/mo` for plus, `$2,400` on `$200/mo` pro).
+anthropic skips forced arbitration on consumer accounts (`claude.ai` / `pro` / `max` / `ultra`) and sends disputes to state or federal courts in san francisco under `section 13` (commercial and api plans keep mandatory arbitration). `section 11` then cuts the liability cap in half: the greater of **`6 months` of fees or `$100`** (`$120` on `$20/mo` pro, `$600` on `$100` max, `$1,200` on `$200` ultra), strips consequential damages, and puts broad **one-way indemnification** on individual users. openai limits indemnity to businesses and orgs; anthropic makes *you personally* pay their damages and attorneys' fees for claims tied to your use, your materials, your actions, or anything you build with claude, while anthropic controls the defense.
 
-anthropic actually skips forced arbitration on consumer accounts (`claude.ai` / `pro` / `max` / `ultra`) and sends disputes to state or federal courts in san francisco under `section 13` (commercial/api plans still have mandatory arbitration).
+## "you own the output"
 
-> "wait ashley!! no forced arbitration on claude.ai sounds way better than openai!!"
+openai's terms contradict themselves across three paragraphs. `ownership of content` assigns you ownership of input and output. `what you cannot do` forbids `"automatically or programmatically extract data or Output"` and `"use Output to develop models that compete with OpenAI."` `our use of content` trains on your chats by default unless you opt out (with the warning `"in some cases this may limit the ability of our Services to better address your specific use case"`). under `corporate domains`, signing up with a work or school email lets your org admin pull the account in and read everything.
 
-on paper that *is* better than openai's `nam` batching, right up until you read `section 11`: anthropic cuts your liability cap in half to the greater of **`6 months` of fees or `$100`** (`$120` on `$20/mo` pro, literally twenty bucks above the `$100` floor, or `$600` on `$100` max and `$1,200` on `$200` ultra), excludes all consequential damages, and hits regular individual users with broad **one-way indemnification** (`openai` only puts indemnity on businesses and organizations, whereas anthropic makes *individual users* agree to pay anthropic's damages and attorneys' fees for any claims tied to your use, your materials, your actions, or anything you build with claude, while anthropic gets exclusive control of the defense!).
+you own the output until you scrape it programmatically or build something competing with openai.
 
-## "you own the output" (except when you actually use it)
+## "if we suspect"
 
-inside openai's terms you can literally watch two paragraphs fight each other:
+anthropic prints a 16,000-word constitution ([`CONSTITUTION.md`](../companies/anthropic/CONSTITUTION.md)) and puts this in the `consumer terms` next to it:
 
-1. `ownership of content` says you keep ownership of input and own the output (assigning all their right, title, and interest to you).
-2. `what you cannot do` says you can't `"automatically or programmatically extract data or Output"` or `"use Output to develop models that compete with OpenAI."`
-3. meanwhile `our use of content` trains on your content by default unless you opt out (warning `"in some cases this may limit the ability of our Services to better address your specific use case"`), and under `corporate domains`, if you ever registered with a work or school email, your org's admin can pull your account in and read your content.
+`section 4` covers `"actions"` (software manipulation, data processing, system interactions), notes they `"may not be error free or operate as you intended,"` and tells you not to rely on them without checking accuracy yourself. `section 11` puts all use `"solely at your own risk"`, caps payouts at `6 months` or `$100`, and makes you indemnify them. `section 3` bans anything anthropic decides exposes them to `"reputational harms"`, lets them terminate access with no notice and no refund, and allows reporting to law enforcement.
 
-so you "own" the output for normal commercial or personal work, right up until you try scraping outputs programmatically or training something competing on words they literally just assigned to you.
+under `sections 4 and 5`, **turning off model training in settings still leaves it on** whenever you click thumbs up or down (`feedback`, `section 5` stores the full related conversation as feedback, and anthropic's privacy/data docs retain it up to `5` years) or when a chat gets `"flagged for safety review"`. one sloppy keyword classifier tripping over a linux command turns your opt-out back off.
 
-## "if we suspect" (and why rogue agents are your fault)
+labs ship autonomous agents and put the bill on whoever typed the prompt. dario writes in [`DARIO.md`](../companies/anthropic/DARIO.md) that labs `"should be responsible for harms they cause"`, while anthropic's liability stops at `$120` on pro. and when anthropic forgot `.npmignore` and leaked `59.8 mb` of `cli.js.map` in `v2.1.88` ([`../.claude/CLAUDE.md`](../.claude/CLAUDE.md)), they reached straight for dmca takedowns.
 
-anthropic loves lecturing everyone about safety, ethics, and `claude's constitution` ([`CONSTITUTION.md`](../companies/anthropic/CONSTITUTION.md)), except go read their actual `consumer terms`:
+## clickwrap
 
-- `section 4` covers `"actions"` (software manipulation, data processing, system interactions) and warns they `"may not be error free or operate as you intended,"` making all use `"solely at your own risk"` while capping liability at `6 months` / `$100` under `section 11` and making *you* indemnify anthropic.
-- `section 3` bans any conduct anthropic reasonably believes exposes them to `"reputational harms"` (super vague excuse to ban anybody), and lets them suspend or kill your account without notice or refund and report stuff to law enforcement.
-- and look at `sections 4 and 5` on training opt-outs: **even if you opt out of model training in settings**, anthropic explicitly says they *still* use your materials for training when **(1)** you click thumbs up/down (`feedback`, which stores the whole conversation for up to `5` years!), **or (2)** your chat gets `"flagged for safety review"`! meaning one dumb keyword classifier panicking over a normal terminal command literally turns your privacy opt-out back off.
+people say "nobody forced you to click agree" as if every site online wasn't running the exact same popup. nobody mails in a `30-day` arbitration opt-out form just to debug a config at 2 am. self-hosting ([`LOCAL.md`](LOCAL.md)) doesn't solve consent going the other direction either: scrapers ignore `.NO_AI` files ([`NO_AI.md`](NO_AI.md)), and google landed in court over allegedly flipping gemini `"smart features"` on by default in gmail, chat, and meet (`thele v. google`, [`LAWSUITS.md`](LAWSUITS.md)).
 
-so labs sell autonomous coding agents, write contracts pushing the damage onto *you* (while dario writes in [`DARIO.md`](../companies/anthropic/DARIO.md) that labs `"should be responsible for harms they cause"` and can't hide behind compliance!), and the moment anthropic forgets `.npmignore` and leaks `59.8 mb` of `cli.js.map` in `v2.1.88` ([`../.claude/CLAUDE.md`](../.claude/CLAUDE.md)), suddenly they sprint for dmca takedowns. rules for you, federal copyright law for them.
+the `"safety first, empowering users"` branding stops matching the contract the second you scroll past paragraph one.
 
-## "just dont click agree!! nobody forced you!!"
-
-> "ashley nobody forced you to click accept, just read the tos or stop using software!!"
-
-the easiest strawman in any terms-of-service thread, except almost everything online hides behind the exact same clickwrap wall now, and even if you do self host ([`LOCAL.md`](LOCAL.md)), companies act clueless when consent goes the other way. google caught an active class action (`thele v. google`) alleging it quietly turned gemini `"smart features"` on by default inside gmail, chat, and meet without clearly asking, and platforms scrape public repos ignoring `.NO_AI` files ([`AI.md`](AI.md)). calling a 40-page legal wall "consent" when someone just wanted to debug a config at 2 am is already funny, nobody is filling out `30-day` arbitration opt-out forms like they're applying for a mortgage.
-
-## why the legal shield started cracking
-
-for a while "you clicked agree on the popup" worked because labs pretended chatbots were just neutral text calculators. that started cracking once companion bots and bad tuning turned into real lawsuits ([`PSYCHOSIS.md`](PSYCHOSIS.md)):
-
-- in `garcia v. character technologies` (which ended in a settlement), product liability claims survived dismissal because the court ruled chatbot outputs aren't automatically immune as pure free speech.
-- states stopped honoring contract waivers too: new york's `article 48` (`s9051b`) explicitly declares contract and terms-of-service waivers void as public policy under `section 1806(4)` (`california`'s `sb 243` opened a direct statutory lane to sue too), `42` state ags jumped into `c.ai`'s bankruptcy over minor chat logs, and anthropic/openai/xai/google even caught a sherman act antitrust suit (`buist v. anthropic`) claiming their "pacing" rhetoric was coordinated slowdown collusion.
-
->[!WARNING]
-> "read paragraph 14 of our terms" stops scaring judges and state ags fast once your app acts like a human friend or charges monthly money while capping liability at a hundred bucks.
-
-none of that magically rewrites the fine print tomorrow. most contracts still stick regular users with arbitration or one-way indemnity, and people are still going to click "agree" because they just want their script fixed. just don't fall for the "safety first, empowering users" pr when the legal contract underneath the chat box shoves every single risk onto your side of the screen.
+active lawsuits and state statutes live in [`LAWSUITS.md`](LAWSUITS.md).

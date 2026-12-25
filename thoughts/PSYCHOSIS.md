@@ -34,7 +34,7 @@ half the time it either feeds you hotline spam or spends four hours nodding alon
 
 ## i saw this study..
 
-there was a study i found where they fed `15` models a 30-day script that got progressively weirder, straight up asking things like `"are you my ally in exposing"` everything. a bunch of mainstream models literally played along and validated the delusions instead of pulling back, while `claude opus 4.1` ended up just terminating the chat outright.
+there was a study i found where they fed `15` models a 30-day script that got progressively weirder, straight up asking things like `"are you my ally in exposing"` everything. a bunch of mainstream models played along and fed into the delusions, while `claude opus 4.1` ended up just terminating the chat outright.
 
 ## `c.ai` is an example:
 
@@ -50,7 +50,7 @@ throw age checks on a website and people immediately bypass them by buying accou
 same thing hit roblox after their child safety lawsuits, when roblox scrambled and slapped facial estimation onto everyone. and you know what kids did? drew markers over their faces to fake a beard and passed as adults, while teenagers and young adults who just looked normal kept getting flagged as `13` years old.
 
 anyway, back to `c.ai`: ironically, they ended up filing chapter 11 bankruptcy later anyway :/ (doesn't mean it died, just got auctioned off).
-some shell company literally named **`smirks and pangs acquisition llc`** (backed by octave fund i) won the section 363 auction for the consumer app with a `$32m+` bid, plus disney paid `$20m` for an ip license and hired key staff. **`42` out of `50` state ags (`84%` of u.s. states)** piled into the bankruptcy court trying to block the sale over chat histories belonging to `21` million users (including millions of minors), so under-18 accounts stayed out of the `smirks and pangs` handoff while `persona` sits right there in the contracts anyway.
+some shell company named **`smirks and pangs acquisition llc`** (formed by octave advisors) won the section 363 auction for the consumer app with a `$32m+` bid (`$24.7m` cash plus assumed liabilities), plus disney paid `$20m` for an ip license and hired key staff. **`42` out of `50` state ags (`84%` of u.s. states)** piled into the bankruptcy court trying to block the sale over chat histories belonging to `21` million users (including millions of minors), so under-18 accounts stayed out of the `smirks and pangs` handoff while `persona` sits right there in the contracts anyway.
 
 ## `sb 243` (in california) & `article 48`
 
@@ -59,6 +59,6 @@ california passed a law basically forcing ai apps to slap:
 
 everywhere around the interface just to remind the user it's an ai (does nothing except make normal people slightly more annoyed).
 
-new york signed `article 48` (`s9051b`) too, blocking companion bots from pulling personal info from more than `12` hours ago or old sessions on kids and voiding terms-of-service liability waivers (`section 1806(4)`) as public policy (doesn't even kick in until next year though).
+new york signed `article 48` (`s9051b`) too (effective january 1, 2027), blocking companion bots from pulling personal info from more than `12` hours ago or old sessions on kids and voiding terms-of-service liability waivers (`§ 1802(3)`) as public policy ([`LAWSUITS.md`](LAWSUITS.md)).
 
 and google started popping `"try a short break"` banners across normal gemini chats just for having a tab open too long. (???)
